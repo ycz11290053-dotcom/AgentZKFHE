@@ -1,0 +1,116 @@
+{
+  "baselines": {
+    "routing_floyd_bl": {
+      "mean_reward": 1.2856866249293089,
+      "delay": 7.347321094042712,
+      "throughput": 2.669
+    },
+    "battle_greedy": {
+      "mean_reward": 1.2488833228523535,
+      "kills": 254.4,
+      "deaths": 305.6,
+      "kd_ratio": 0.8324607329842931
+    }
+  },
+  "runs": {
+    "routing_dot_seed0": {
+      "mean_reward": 1.3723966478351501,
+      "delay": 7.093888822187537,
+      "throughput": 2.7763333333333335
+    },
+    "routing_edge_local_seed0": {
+      "mean_reward": 1.3670966496914625,
+      "delay": 7.12671810947673,
+      "throughput": 2.764666666666667
+    },
+    "routing_edge_noreg_seed0": {
+      "mean_reward": 1.3702133165237806,
+      "delay": 7.096091401082381,
+      "throughput": 2.771666666666667
+    },
+    "battle_dot_seed0": {
+      "mean_reward": 0.998297397390823,
+      "kills": 198.5,
+      "deaths": 93.1,
+      "kd_ratio": 2.1321160042964555
+    },
+    "battle_edge_local_seed0": {
+      "mean_reward": 1.0159414795033324,
+      "kills": 202.3,
+      "deaths": 87.6,
+      "kd_ratio": 2.3093607305936077
+    },
+    "battle_edge_noreg_seed0": {
+      "mean_reward": 1.0427867301778364,
+      "kills": 207.35,
+      "deaths": 90.5,
+      "kd_ratio": 2.2911602209944752
+    },
+    "routing_dot_seed1": {
+      "mean_reward": 1.369536649958541,
+      "delay": 7.114106884930187,
+      "throughput": 2.769333333333333
+    },
+    "routing_dot_seed2": {
+      "mean_reward": 1.3746533188894392,
+      "delay": 7.090571017274472,
+      "throughput": 2.7786666666666666
+    },
+    "routing_edge_local_seed1": {
+      "mean_reward": 1.3644799821246416,
+      "delay": 7.139183969097054,
+      "throughput": 2.7613333333333334
+    },
+    "routing_edge_local_seed2": {
+      "mean_reward": 1.3685166476995996,
+      "delay": 7.108850090307044,
+      "throughput": 2.7683333333333335
+    },
+    "routing_edge_noreg_seed1": {
+      "mean_reward": 1.3699599848724902,
+      "delay": 7.11934552454283,
+      "throughput": 2.770666666666666
+    },
+    "routing_edge_noreg_seed2": {
+      "mean_reward": 1.3703499812483788,
+      "delay": 7.1126608151977875,
+      "throughput": 2.772333333333333
+    },
+    "battle_dot_seed1": {
+      "mean_reward": 0.9904060623814779,
+      "kills": 196.6,
+      "deaths": 92.8,
+      "kd_ratio": 2.1185344827586206
+    },
+    "battle_dot_seed2": {
+      "mean_reward": 0.9755298961058143,
+      "kills": 195.15,
+      "deaths": 98.6,
+      "kd_ratio": 1.9792089249492901
+    },
+    "battle_edge_local_seed1": {
+      "mean_reward": 1.0280005658461981,
+      "kills": 204.45,
+      "deaths": 91.6,
+      "kd_ratio": 2.231986899563319
+    },
+    "battle_edge_local_seed2": {
+      "mean_reward": 1.0264473139651817,
+      "kills": 204.15,
+      "deaths": 96.5,
+      "kd_ratio": 2.1155440414507773
+    },
+    "battle_edge_noreg_seed1": {
+      "mean_reward": 1.030694981715176,
+      "kills": 205.45,
+      "deaths": 91.0,
+      "kd_ratio": 2.2576923076923077
+    },
+    "battle_edge_noreg_seed2": {
+      "mean_reward": 1.028337980256377,
+      "kills": 205.1,
+      "deaths": 92.9,
+      "kd_ratio": 2.207750269106566
+    }
+  }
+}

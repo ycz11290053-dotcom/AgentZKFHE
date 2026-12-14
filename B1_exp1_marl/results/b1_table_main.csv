@@ -1,0 +1,15 @@
+env,config,mean_reward,delay_or_kd,thru_or_kills,deaths,db_l1_pct,db_l2_pct
+routing,Floyd_w_BL,1.2857,7.3473,2.669,0.0,0.0,0.0
+routing,DGN_dot_FP32,1.3722,7.0995,2.7748,0.0,0.0,0.0
+routing,DGN_edge_FP32,1.3667,7.1249,2.7648,0.0,0.0,0.0
+routing,AgentZKFHE_Q16_noDB,1.3618,7.1455,2.7554,0.0,0.0,0.0
+routing,AgentZKFHE_Q256_noDB,1.3655,7.1275,2.7623,0.0,0.0,0.0
+routing,AgentZKFHE_Q256_tau2,1.3657,7.1276,2.7628,0.0,6.26,1.89
+routing,AgentZKFHE_Q256_tau4,1.3657,7.1276,2.7628,0.0,6.66,2.5
+battle,Greedy_Heuristic,1.2636,0.8342,258.0333,309.3,0.0,0.0
+battle,DGN_dot_FP32,0.9909,2.0666,197.1667,95.4778,0.0,0.0
+battle,DGN_edge_FP32,1.0217,2.2023,203.2556,92.4,0.0,0.0
+battle,AgentZKFHE_Q16_noDB,1.0155,2.231,202.0667,90.7,0.0,0.0
+battle,AgentZKFHE_Q256_noDB,1.0123,2.1951,201.3556,91.8222,0.0,0.0
+battle,AgentZKFHE_Q256_tau2,1.0156,2.1978,202.0222,92.0111,2.79,33.41
+battle,AgentZKFHE_Q256_tau4,1.0146,2.1969,201.6889,91.9111,3.1,33.67

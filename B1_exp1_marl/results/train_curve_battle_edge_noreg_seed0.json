@@ -1,0 +1,5716 @@
+{
+  "meta": {
+    "env_name": "battle",
+    "variant": "edge_noreg",
+    "attn_mode": "edge_local",
+    "lambda_kl": 0.0,
+    "seed": 0,
+    "episodes": 800,
+    "steps_per_ep": 100,
+    "train_seconds": 832.38
+  },
+  "final_eval": {
+    "mean_reward": 1.0427867301778364,
+    "kills": 207.35,
+    "deaths": 90.5,
+    "kd_ratio": 2.2911602209944752
+  },
+  "curves": [
+    {
+      "episode": 1,
+      "epsilon": 0.7,
+      "train_reward": 0.052619993046391755,
+      "td_loss": 0.0,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 2,
+      "epsilon": 0.6987,
+      "train_reward": 0.048199992442969235,
+      "td_loss": 0.0,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 3,
+      "epsilon": 0.6975,
+      "train_reward": 0.08247499050805346,
+      "td_loss": 0.13343137632245602,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 4,
+      "epsilon": 0.6962,
+      "train_reward": 0.19739497980568557,
+      "td_loss": 0.1628753013908863,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 5,
+      "epsilon": 0.695,
+      "train_reward": 0.1665699853701517,
+      "td_loss": 0.15718308240175247,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 6,
+      "epsilon": 0.6937,
+      "train_reward": 0.20776497737504543,
+      "td_loss": 0.14218415528535844,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 7,
+      "epsilon": 0.6925,
+      "train_reward": 0.253634972628206,
+      "td_loss": 0.16012938901782037,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 8,
+      "epsilon": 0.6912,
+      "train_reward": 0.25953997682314367,
+      "td_loss": 0.21162383764982223,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 9,
+      "epsilon": 0.69,
+      "train_reward": 0.3520099720614962,
+      "td_loss": 0.2709196799993515,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 10,
+      "epsilon": 0.6887,
+      "train_reward": 0.27379497535526753,
+      "td_loss": 0.3118785920739174,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 11,
+      "epsilon": 0.6875,
+      "train_reward": 0.265264979316853,
+      "td_loss": 0.3546227902173996,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 12,
+      "epsilon": 0.6862,
+      "train_reward": 0.2886299774190411,
+      "td_loss": 0.39788033306598664,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 13,
+      "epsilon": 0.685,
+      "train_reward": 0.3574999712617137,
+      "td_loss": 0.4421538603305817,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 14,
+      "epsilon": 0.6837,
+      "train_reward": 0.3756849695183337,
+      "td_loss": 0.5066221123933792,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 15,
+      "epsilon": 0.6825,
+      "train_reward": 0.3755349758756347,
+      "td_loss": 0.5804959791898727,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 16,
+      "epsilon": 0.6812,
+      "train_reward": 0.30742497455212286,
+      "td_loss": 0.6492423808574677,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 17,
+      "epsilon": 0.68,
+      "train_reward": 0.29643497450044376,
+      "td_loss": 0.7249632072448731,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 18,
+      "epsilon": 0.6787,
+      "train_reward": 0.3651199690182693,
+      "td_loss": 0.7841448915004731,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 19,
+      "epsilon": 0.6775,
+      "train_reward": 0.32398497364716605,
+      "td_loss": 0.8426269006729126,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 20,
+      "epsilon": 0.6762,
+      "train_reward": 0.3332899713516235,
+      "td_loss": 0.916125419139862,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 21,
+      "epsilon": 0.675,
+      "train_reward": 0.40733996958704666,
+      "td_loss": 0.9894468522071839,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 22,
+      "epsilon": 0.6737,
+      "train_reward": 0.3323349747154862,
+      "td_loss": 1.0080380034446716,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 23,
+      "epsilon": 0.6725,
+      "train_reward": 0.32352997628739105,
+      "td_loss": 1.037874926328659,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 24,
+      "epsilon": 0.6712,
+      "train_reward": 0.36984497410943734,
+      "td_loss": 1.0565909242630005,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 25,
+      "epsilon": 0.67,
+      "train_reward": 0.4262099694903009,
+      "td_loss": 1.0607726073265076,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 26,
+      "epsilon": 0.6687,
+      "train_reward": 0.38690997249446807,
+      "td_loss": 1.1207688128948212,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 27,
+      "epsilon": 0.6675,
+      "train_reward": 0.372384973349981,
+      "td_loss": 1.093721979856491,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 28,
+      "epsilon": 0.6663,
+      "train_reward": 0.32529997660312804,
+      "td_loss": 1.122432121038437,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 29,
+      "epsilon": 0.665,
+      "train_reward": 0.26833997812122107,
+      "td_loss": 1.153393783569336,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 30,
+      "epsilon": 0.6637,
+      "train_reward": 0.29472998016048224,
+      "td_loss": 1.1438425302505493,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 31,
+      "epsilon": 0.6625,
+      "train_reward": 0.2678299785568379,
+      "td_loss": 1.1664303052425384,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 32,
+      "epsilon": 0.6613,
+      "train_reward": 0.27446497968165207,
+      "td_loss": 1.165074453353882,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 33,
+      "epsilon": 0.66,
+      "train_reward": 0.3754449736326933,
+      "td_loss": 1.2053961300849914,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 34,
+      "epsilon": 0.6587,
+      "train_reward": 0.30935497653204946,
+      "td_loss": 1.1656811034679413,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 35,
+      "epsilon": 0.6575,
+      "train_reward": 0.3231099773547612,
+      "td_loss": 1.1749219381809235,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 36,
+      "epsilon": 0.6562,
+      "train_reward": 0.37930497315479444,
+      "td_loss": 1.170918391942978,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 37,
+      "epsilon": 0.655,
+      "train_reward": 0.28233997569885105,
+      "td_loss": 1.1883651196956635,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 38,
+      "epsilon": 0.6537,
+      "train_reward": 0.36280497437343,
+      "td_loss": 1.2017866241931916,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 39,
+      "epsilon": 0.6525,
+      "train_reward": 0.2540899833803996,
+      "td_loss": 1.1649846148490905,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 40,
+      "epsilon": 0.6512,
+      "train_reward": 0.3670249753096141,
+      "td_loss": 1.1630020833015442,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 41,
+      "epsilon": 0.65,
+      "train_reward": 0.25281997881596907,
+      "td_loss": 1.1458071947097779,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 42,
+      "epsilon": 0.6487,
+      "train_reward": 0.34542497102869674,
+      "td_loss": 1.1456919193267823,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 43,
+      "epsilon": 0.6475,
+      "train_reward": 0.33122497584903615,
+      "td_loss": 1.1479935717582703,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 44,
+      "epsilon": 0.6462,
+      "train_reward": 0.22686498124850915,
+      "td_loss": 1.1414978086948395,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 45,
+      "epsilon": 0.645,
+      "train_reward": 0.35356997882248836,
+      "td_loss": 1.1138366746902466,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 46,
+      "epsilon": 0.6437,
+      "train_reward": 0.311179975066334,
+      "td_loss": 1.1421923840045929,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 47,
+      "epsilon": 0.6425,
+      "train_reward": 0.33702997242100535,
+      "td_loss": 1.0933173310756683,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 48,
+      "epsilon": 0.6412,
+      "train_reward": 0.3929699701280333,
+      "td_loss": 1.1296021509170533,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 49,
+      "epsilon": 0.64,
+      "train_reward": 0.2765399811929092,
+      "td_loss": 1.0629093182086944,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 50,
+      "epsilon": 0.6387,
+      "train_reward": 0.29364497965434566,
+      "td_loss": 1.059499899148941,
+      "kl_loss": 0.0,
+      "eval": {
+        "mean_reward": 0.6172624859615462,
+        "kills": 82.6,
+        "deaths": 96.6,
+        "kd_ratio": 0.855072463768116
+      }
+    },
+    {
+      "episode": 51,
+      "epsilon": 0.6375,
+      "train_reward": 0.3375449776323512,
+      "td_loss": 1.0764168572425843,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 52,
+      "epsilon": 0.6362,
+      "train_reward": 0.28239497672533614,
+      "td_loss": 1.0484602773189544,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 53,
+      "epsilon": 0.635,
+      "train_reward": 0.333084973434452,
+      "td_loss": 1.0865955901145936,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 54,
+      "epsilon": 0.6337,
+      "train_reward": 0.34768498078570703,
+      "td_loss": 1.0382149827480316,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 55,
+      "epsilon": 0.6325,
+      "train_reward": 0.25412998233688994,
+      "td_loss": 1.0608044624328614,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 56,
+      "epsilon": 0.6312,
+      "train_reward": 0.31420497573912143,
+      "td_loss": 1.0344022297859192,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 57,
+      "epsilon": 0.63,
+      "train_reward": 0.30256997341755776,
+      "td_loss": 1.015175951719284,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 58,
+      "epsilon": 0.6287,
+      "train_reward": 0.3501199761312455,
+      "td_loss": 1.0083247363567351,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 59,
+      "epsilon": 0.6275,
+      "train_reward": 0.3301499775098637,
+      "td_loss": 1.0071134567260742,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 60,
+      "epsilon": 0.6262,
+      "train_reward": 0.3593349698348902,
+      "td_loss": 1.0075645339488983,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 61,
+      "epsilon": 0.625,
+      "train_reward": 0.2894349775579758,
+      "td_loss": 1.0254606223106384,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 62,
+      "epsilon": 0.6238,
+      "train_reward": 0.3705349738150835,
+      "td_loss": 0.9990077304840088,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 63,
+      "epsilon": 0.6225,
+      "train_reward": 0.32414997822139413,
+      "td_loss": 0.9996381902694702,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 64,
+      "epsilon": 0.6212,
+      "train_reward": 0.410244969795458,
+      "td_loss": 1.0041411709785462,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 65,
+      "epsilon": 0.62,
+      "train_reward": 0.255624978216365,
+      "td_loss": 0.9998229372501374,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 66,
+      "epsilon": 0.6187,
+      "train_reward": 0.3294699767092243,
+      "td_loss": 0.9980910706520081,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 67,
+      "epsilon": 0.6175,
+      "train_reward": 0.38281997191486883,
+      "td_loss": 0.9968876111507415,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 68,
+      "epsilon": 0.6162,
+      "train_reward": 0.32536997118033467,
+      "td_loss": 0.9951423645019531,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 69,
+      "epsilon": 0.615,
+      "train_reward": 0.3919499693904072,
+      "td_loss": 0.9389974677562714,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 70,
+      "epsilon": 0.6138,
+      "train_reward": 0.33253497435711327,
+      "td_loss": 0.9827120220661163,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 71,
+      "epsilon": 0.6125,
+      "train_reward": 0.3456149740680121,
+      "td_loss": 0.9793863189220429,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 72,
+      "epsilon": 0.6112,
+      "train_reward": 0.38655497138621286,
+      "td_loss": 0.9562535429000855,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 73,
+      "epsilon": 0.61,
+      "train_reward": 0.34362997563555836,
+      "td_loss": 0.970324615240097,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 74,
+      "epsilon": 0.6088,
+      "train_reward": 0.40875997391529384,
+      "td_loss": 0.9617902767658234,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 75,
+      "epsilon": 0.6075,
+      "train_reward": 0.38954497176920994,
+      "td_loss": 0.9439369058609008,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 76,
+      "epsilon": 0.6062,
+      "train_reward": 0.3945849707629532,
+      "td_loss": 0.9530536782741547,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 77,
+      "epsilon": 0.605,
+      "train_reward": 0.40864497164729985,
+      "td_loss": 0.9638218533992767,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 78,
+      "epsilon": 0.6038,
+      "train_reward": 0.39109497614204886,
+      "td_loss": 0.935334038734436,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 79,
+      "epsilon": 0.6025,
+      "train_reward": 0.4051199725735933,
+      "td_loss": 0.9352602922916412,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 80,
+      "epsilon": 0.6012,
+      "train_reward": 0.3445649746805429,
+      "td_loss": 0.9584260976314545,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 81,
+      "epsilon": 0.6,
+      "train_reward": 0.3085149791976437,
+      "td_loss": 0.9581593668460846,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 82,
+      "epsilon": 0.5988,
+      "train_reward": 0.3399849765421823,
+      "td_loss": 0.9557820773124694,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 83,
+      "epsilon": 0.5975,
+      "train_reward": 0.4386349721695296,
+      "td_loss": 0.9563028335571289,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 84,
+      "epsilon": 0.5962,
+      "train_reward": 0.40128997316467574,
+      "td_loss": 0.972057877779007,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 85,
+      "epsilon": 0.595,
+      "train_reward": 0.3665449747175444,
+      "td_loss": 0.9608614814281463,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 86,
+      "epsilon": 0.5938,
+      "train_reward": 0.33302497854921964,
+      "td_loss": 0.9606088852882385,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 87,
+      "epsilon": 0.5925,
+      "train_reward": 0.3721699729491956,
+      "td_loss": 0.9615854024887085,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 88,
+      "epsilon": 0.5912,
+      "train_reward": 0.3612549750250764,
+      "td_loss": 0.9419685888290406,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 89,
+      "epsilon": 0.59,
+      "train_reward": 0.3547399763460271,
+      "td_loss": 0.9408574175834655,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 90,
+      "epsilon": 0.5887,
+      "train_reward": 0.36857497380813586,
+      "td_loss": 0.9451119065284729,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 91,
+      "epsilon": 0.5875,
+      "train_reward": 0.415574973761104,
+      "td_loss": 0.9411698758602143,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 92,
+      "epsilon": 0.5862,
+      "train_reward": 0.3240899769694079,
+      "td_loss": 0.9412320101261139,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 93,
+      "epsilon": 0.585,
+      "train_reward": 0.45374497139127923,
+      "td_loss": 0.9600877225399017,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 94,
+      "epsilon": 0.5837,
+      "train_reward": 0.4047299727774225,
+      "td_loss": 0.9399606359004974,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 95,
+      "epsilon": 0.5825,
+      "train_reward": 0.38001997377956287,
+      "td_loss": 0.9296574246883392,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 96,
+      "epsilon": 0.5812,
+      "train_reward": 0.35106497527332975,
+      "td_loss": 0.940000946521759,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 97,
+      "epsilon": 0.58,
+      "train_reward": 0.44463496884098275,
+      "td_loss": 0.9454490649700165,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 98,
+      "epsilon": 0.5787,
+      "train_reward": 0.37406497264746574,
+      "td_loss": 0.9688145923614502,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 99,
+      "epsilon": 0.5775,
+      "train_reward": 0.3636099742469378,
+      "td_loss": 0.935929446220398,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 100,
+      "epsilon": 0.5762,
+      "train_reward": 0.4341549684340134,
+      "td_loss": 0.9735907447338105,
+      "kl_loss": 0.0,
+      "eval": {
+        "mean_reward": 0.7339014655299252,
+        "kills": 96.2,
+        "deaths": 76.6,
+        "kd_ratio": 1.255874673629243
+      }
+    },
+    {
+      "episode": 101,
+      "epsilon": 0.575,
+      "train_reward": 0.38253997143590823,
+      "td_loss": 0.9757262516021729,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 102,
+      "epsilon": 0.5737,
+      "train_reward": 0.40109497144585476,
+      "td_loss": 0.9664292824268341,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 103,
+      "epsilon": 0.5725,
+      "train_reward": 0.41000996918184685,
+      "td_loss": 0.970893646478653,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 104,
+      "epsilon": 0.5713,
+      "train_reward": 0.4119649713835679,
+      "td_loss": 0.9702366387844086,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 105,
+      "epsilon": 0.57,
+      "train_reward": 0.379224975774996,
+      "td_loss": 0.9576601707935333,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 106,
+      "epsilon": 0.5687,
+      "train_reward": 0.3724849735177122,
+      "td_loss": 0.9651278746128082,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 107,
+      "epsilon": 0.5675,
+      "train_reward": 0.4151049700425938,
+      "td_loss": 0.9650826454162598,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 108,
+      "epsilon": 0.5662,
+      "train_reward": 0.4316549725132063,
+      "td_loss": 0.9466683840751648,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 109,
+      "epsilon": 0.565,
+      "train_reward": 0.4337249794439413,
+      "td_loss": 0.9616166722774505,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 110,
+      "epsilon": 0.5637,
+      "train_reward": 0.46004497731337324,
+      "td_loss": 0.9776742553710938,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 111,
+      "epsilon": 0.5625,
+      "train_reward": 0.4361649720557034,
+      "td_loss": 0.9789869630336762,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 112,
+      "epsilon": 0.5613,
+      "train_reward": 0.45566497047431764,
+      "td_loss": 0.9667264425754547,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 113,
+      "epsilon": 0.56,
+      "train_reward": 0.46693996561225504,
+      "td_loss": 0.9669766736030578,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 114,
+      "epsilon": 0.5587,
+      "train_reward": 0.36253497485537084,
+      "td_loss": 0.9439823555946351,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 115,
+      "epsilon": 0.5575,
+      "train_reward": 0.34563997738994656,
+      "td_loss": 0.9612094366550445,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 116,
+      "epsilon": 0.5563,
+      "train_reward": 0.49578496905509384,
+      "td_loss": 0.9645207214355469,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 117,
+      "epsilon": 0.555,
+      "train_reward": 0.40279497326817365,
+      "td_loss": 0.9624016320705414,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 118,
+      "epsilon": 0.5537,
+      "train_reward": 0.3305849741236307,
+      "td_loss": 0.9435399639606475,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 119,
+      "epsilon": 0.5525,
+      "train_reward": 0.42570997051429005,
+      "td_loss": 0.958939881324768,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 120,
+      "epsilon": 0.5513,
+      "train_reward": 0.4647749737801496,
+      "td_loss": 0.9377585864067077,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 121,
+      "epsilon": 0.55,
+      "train_reward": 0.4892299742461182,
+      "td_loss": 0.9559284746646881,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 122,
+      "epsilon": 0.5487,
+      "train_reward": 0.4426599659770727,
+      "td_loss": 0.9548368799686432,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 123,
+      "epsilon": 0.5475,
+      "train_reward": 0.4206799708260223,
+      "td_loss": 0.9366228818893433,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 124,
+      "epsilon": 0.5463,
+      "train_reward": 0.43613997160689905,
+      "td_loss": 0.9649368858337403,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 125,
+      "epsilon": 0.545,
+      "train_reward": 0.35580997394630687,
+      "td_loss": 0.9548855328559875,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 126,
+      "epsilon": 0.5437,
+      "train_reward": 0.40515997146838345,
+      "td_loss": 0.9462180888652801,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 127,
+      "epsilon": 0.5425,
+      "train_reward": 0.45670996997971086,
+      "td_loss": 0.9573643517494201,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 128,
+      "epsilon": 0.5413,
+      "train_reward": 0.47249496275559066,
+      "td_loss": 0.9711220324039459,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 129,
+      "epsilon": 0.54,
+      "train_reward": 0.4447799685341306,
+      "td_loss": 0.958751244544983,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 130,
+      "epsilon": 0.5387,
+      "train_reward": 0.4510899716219865,
+      "td_loss": 0.958122546672821,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 131,
+      "epsilon": 0.5375,
+      "train_reward": 0.43814497485989706,
+      "td_loss": 0.9587094175815583,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 132,
+      "epsilon": 0.5363,
+      "train_reward": 0.496554965225514,
+      "td_loss": 0.9764361071586609,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 133,
+      "epsilon": 0.535,
+      "train_reward": 0.4131249699415639,
+      "td_loss": 0.9594176936149598,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 134,
+      "epsilon": 0.5337,
+      "train_reward": 0.4657549675926566,
+      "td_loss": 0.9748599374294281,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 135,
+      "epsilon": 0.5325,
+      "train_reward": 0.4086049722111784,
+      "td_loss": 0.976860716342926,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 136,
+      "epsilon": 0.5312,
+      "train_reward": 0.36788497554603966,
+      "td_loss": 0.9614856135845185,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 137,
+      "epsilon": 0.53,
+      "train_reward": 0.4408799717272632,
+      "td_loss": 0.9703658068180084,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 138,
+      "epsilon": 0.5287,
+      "train_reward": 0.43940997270867227,
+      "td_loss": 0.9602474009990692,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 139,
+      "epsilon": 0.5275,
+      "train_reward": 0.5387699670554139,
+      "td_loss": 0.9810699510574341,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 140,
+      "epsilon": 0.5262,
+      "train_reward": 0.4826749696000479,
+      "td_loss": 0.9704171335697174,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 141,
+      "epsilon": 0.525,
+      "train_reward": 0.4671699692029506,
+      "td_loss": 0.9780479216575623,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 142,
+      "epsilon": 0.5237,
+      "train_reward": 0.4908899713982828,
+      "td_loss": 0.9814659190177918,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 143,
+      "epsilon": 0.5225,
+      "train_reward": 0.4887799686775543,
+      "td_loss": 0.9617433273792266,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 144,
+      "epsilon": 0.5212,
+      "train_reward": 0.35384997619898056,
+      "td_loss": 0.9962876260280609,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 145,
+      "epsilon": 0.52,
+      "train_reward": 0.3677049747807905,
+      "td_loss": 0.9822854280471802,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 146,
+      "epsilon": 0.5187,
+      "train_reward": 0.3971099748369306,
+      "td_loss": 0.9625307476520538,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 147,
+      "epsilon": 0.5175,
+      "train_reward": 0.39116497569251807,
+      "td_loss": 0.9634153151512146,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 148,
+      "epsilon": 0.5162,
+      "train_reward": 0.47001497458433733,
+      "td_loss": 0.9936026382446289,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 149,
+      "epsilon": 0.515,
+      "train_reward": 0.4466799687081948,
+      "td_loss": 0.9757311379909516,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 150,
+      "epsilon": 0.5137,
+      "train_reward": 0.4036199704697356,
+      "td_loss": 0.9783427083492279,
+      "kl_loss": 0.0,
+      "eval": {
+        "mean_reward": 0.9228419658992207,
+        "kills": 122.4,
+        "deaths": 84.6,
+        "kd_ratio": 1.446808510638298
+      }
+    },
+    {
+      "episode": 151,
+      "epsilon": 0.5125,
+      "train_reward": 0.47321996971266345,
+      "td_loss": 0.9751248741149903,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 152,
+      "epsilon": 0.5112,
+      "train_reward": 0.50378996319836,
+      "td_loss": 0.955676692724228,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 153,
+      "epsilon": 0.51,
+      "train_reward": 0.47538997189607474,
+      "td_loss": 0.9896313488483429,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 154,
+      "epsilon": 0.5088,
+      "train_reward": 0.47440996827324855,
+      "td_loss": 0.9624591708183289,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 155,
+      "epsilon": 0.5075,
+      "train_reward": 0.48525996804237365,
+      "td_loss": 0.9763057005405426,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 156,
+      "epsilon": 0.5062,
+      "train_reward": 0.4076399719202891,
+      "td_loss": 0.9841299784183503,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 157,
+      "epsilon": 0.505,
+      "train_reward": 0.4733849703450687,
+      "td_loss": 0.9628768718242645,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 158,
+      "epsilon": 0.5038,
+      "train_reward": 0.6070449643605389,
+      "td_loss": 0.9776458835601807,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 159,
+      "epsilon": 0.5025,
+      "train_reward": 0.5539549725223333,
+      "td_loss": 1.0022855269908906,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 160,
+      "epsilon": 0.5012,
+      "train_reward": 0.5292049637809396,
+      "td_loss": 0.9828287947177887,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 161,
+      "epsilon": 0.5,
+      "train_reward": 0.517189969047904,
+      "td_loss": 0.982164055109024,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 162,
+      "epsilon": 0.4987,
+      "train_reward": 0.4918749676155858,
+      "td_loss": 0.9836514055728912,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 163,
+      "epsilon": 0.4975,
+      "train_reward": 0.5006699661095627,
+      "td_loss": 0.9718877792358398,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 164,
+      "epsilon": 0.4962,
+      "train_reward": 0.41844497522804885,
+      "td_loss": 0.9935998368263245,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 165,
+      "epsilon": 0.495,
+      "train_reward": 0.5262449725763872,
+      "td_loss": 1.0140311014652252,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 166,
+      "epsilon": 0.4938,
+      "train_reward": 0.46433496949495745,
+      "td_loss": 0.9838513672351837,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 167,
+      "epsilon": 0.4925,
+      "train_reward": 0.4698299700592179,
+      "td_loss": 1.0025666522979737,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 168,
+      "epsilon": 0.4912,
+      "train_reward": 0.4492449738434516,
+      "td_loss": 0.9845941197872162,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 169,
+      "epsilon": 0.49,
+      "train_reward": 0.5383349648793228,
+      "td_loss": 1.0117875337600708,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 170,
+      "epsilon": 0.4888,
+      "train_reward": 0.5173399680666626,
+      "td_loss": 1.0204283475875855,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 171,
+      "epsilon": 0.4875,
+      "train_reward": 0.43083997012116015,
+      "td_loss": 0.9839454734325409,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 172,
+      "epsilon": 0.4862,
+      "train_reward": 0.5093749647610821,
+      "td_loss": 0.9940565502643586,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 173,
+      "epsilon": 0.485,
+      "train_reward": 0.5986999680055305,
+      "td_loss": 0.9954196381568908,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 174,
+      "epsilon": 0.4838,
+      "train_reward": 0.4517349717882462,
+      "td_loss": 0.9975136172771454,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 175,
+      "epsilon": 0.4825,
+      "train_reward": 0.5638349678996019,
+      "td_loss": 0.9816236865520477,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 176,
+      "epsilon": 0.4812,
+      "train_reward": 0.4957699707057327,
+      "td_loss": 1.0041495060920715,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 177,
+      "epsilon": 0.48,
+      "train_reward": 0.5292499677580781,
+      "td_loss": 0.9948881494998932,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 178,
+      "epsilon": 0.4788,
+      "train_reward": 0.4888649721047841,
+      "td_loss": 1.0207893466949463,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 179,
+      "epsilon": 0.4775,
+      "train_reward": 0.49897497091908005,
+      "td_loss": 1.0085994517803192,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 180,
+      "epsilon": 0.4762,
+      "train_reward": 0.4965699698915705,
+      "td_loss": 0.992826212644577,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 181,
+      "epsilon": 0.475,
+      "train_reward": 0.49243996865814554,
+      "td_loss": 1.0038424563407897,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 182,
+      "epsilon": 0.4738,
+      "train_reward": 0.504059970905073,
+      "td_loss": 1.0208063638210296,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 183,
+      "epsilon": 0.4725,
+      "train_reward": 0.44819997464772315,
+      "td_loss": 1.0153569316864013,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 184,
+      "epsilon": 0.4712,
+      "train_reward": 0.46251496674492953,
+      "td_loss": 0.9913260519504548,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 185,
+      "epsilon": 0.47,
+      "train_reward": 0.48699496905319395,
+      "td_loss": 1.0129196238517761,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 186,
+      "epsilon": 0.4688,
+      "train_reward": 0.4869349673832767,
+      "td_loss": 1.021105604171753,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 187,
+      "epsilon": 0.4675,
+      "train_reward": 0.5850049708341248,
+      "td_loss": 1.0128518295288087,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 188,
+      "epsilon": 0.4662,
+      "train_reward": 0.5925249722856097,
+      "td_loss": 1.0203463065624236,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 189,
+      "epsilon": 0.465,
+      "train_reward": 0.47352496988140047,
+      "td_loss": 1.022747483253479,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 190,
+      "epsilon": 0.4637,
+      "train_reward": 0.5500449666986242,
+      "td_loss": 1.0188767755031585,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 191,
+      "epsilon": 0.4625,
+      "train_reward": 0.4129099750216119,
+      "td_loss": 1.016936868429184,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 192,
+      "epsilon": 0.4612,
+      "train_reward": 0.43805997965391724,
+      "td_loss": 1.0060011970996856,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 193,
+      "epsilon": 0.46,
+      "train_reward": 0.49288997006835417,
+      "td_loss": 0.9932757997512818,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 194,
+      "epsilon": 0.4587,
+      "train_reward": 0.562469964469783,
+      "td_loss": 1.0164017808437347,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 195,
+      "epsilon": 0.4575,
+      "train_reward": 0.5325149725819938,
+      "td_loss": 1.0252401065826415,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 196,
+      "epsilon": 0.4562,
+      "train_reward": 0.5217199642234482,
+      "td_loss": 1.0227038645744324,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 197,
+      "epsilon": 0.455,
+      "train_reward": 0.476864971506875,
+      "td_loss": 1.0185657966136932,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 198,
+      "epsilon": 0.4537,
+      "train_reward": 0.538939972112421,
+      "td_loss": 1.0038616371154785,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 199,
+      "epsilon": 0.4525,
+      "train_reward": 0.555864968826063,
+      "td_loss": 1.027070997953415,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 200,
+      "epsilon": 0.4513,
+      "train_reward": 0.5730299672670662,
+      "td_loss": 1.00920769572258,
+      "kl_loss": 0.0,
+      "eval": {
+        "mean_reward": 0.8790869696061125,
+        "kills": 115.0,
+        "deaths": 72.6,
+        "kd_ratio": 1.5840220385674932
+      }
+    },
+    {
+      "episode": 201,
+      "epsilon": 0.45,
+      "train_reward": 0.44181497071287595,
+      "td_loss": 1.0241808331012725,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 202,
+      "epsilon": 0.4487,
+      "train_reward": 0.6014449669001624,
+      "td_loss": 1.0089813244342805,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 203,
+      "epsilon": 0.4475,
+      "train_reward": 0.5358849718002603,
+      "td_loss": 1.023804566860199,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 204,
+      "epsilon": 0.4462,
+      "train_reward": 0.5371149698446971,
+      "td_loss": 1.0141205561161042,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 205,
+      "epsilon": 0.445,
+      "train_reward": 0.6381849660375155,
+      "td_loss": 1.0175799715518952,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 206,
+      "epsilon": 0.4437,
+      "train_reward": 0.5875649679114576,
+      "td_loss": 1.0311666595935822,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 207,
+      "epsilon": 0.4425,
+      "train_reward": 0.5252199722430668,
+      "td_loss": 1.0354183793067933,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 208,
+      "epsilon": 0.4413,
+      "train_reward": 0.5871949699753896,
+      "td_loss": 1.0482694447040557,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 209,
+      "epsilon": 0.44,
+      "train_reward": 0.5492049684445374,
+      "td_loss": 1.0435195505619048,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 210,
+      "epsilon": 0.4387,
+      "train_reward": 0.5355149690527469,
+      "td_loss": 1.0239169490337372,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 211,
+      "epsilon": 0.4375,
+      "train_reward": 0.6230699695972726,
+      "td_loss": 1.0421235036849976,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 212,
+      "epsilon": 0.4362,
+      "train_reward": 0.5119949708902277,
+      "td_loss": 1.043796305656433,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 213,
+      "epsilon": 0.435,
+      "train_reward": 0.6166999672423117,
+      "td_loss": 1.0377472937107086,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 214,
+      "epsilon": 0.4338,
+      "train_reward": 0.5461049697198905,
+      "td_loss": 1.0254397737979888,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 215,
+      "epsilon": 0.4325,
+      "train_reward": 0.5843749720393681,
+      "td_loss": 1.0412009835243226,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 216,
+      "epsilon": 0.4313,
+      "train_reward": 0.5389949684450402,
+      "td_loss": 1.0624298214912415,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 217,
+      "epsilon": 0.43,
+      "train_reward": 0.5768399693537504,
+      "td_loss": 1.0455780816078186,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 218,
+      "epsilon": 0.4287,
+      "train_reward": 0.5748799693002365,
+      "td_loss": 1.047070686817169,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 219,
+      "epsilon": 0.4275,
+      "train_reward": 0.5218499715183862,
+      "td_loss": 1.0499795389175415,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 220,
+      "epsilon": 0.4263,
+      "train_reward": 0.4896249704854563,
+      "td_loss": 1.0566337513923645,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 221,
+      "epsilon": 0.425,
+      "train_reward": 0.49803496747044845,
+      "td_loss": 1.0597926664352417,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 222,
+      "epsilon": 0.4238,
+      "train_reward": 0.5394099658587947,
+      "td_loss": 1.0634140944480897,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 223,
+      "epsilon": 0.4225,
+      "train_reward": 0.553369966680184,
+      "td_loss": 1.0660043549537659,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 224,
+      "epsilon": 0.4213,
+      "train_reward": 0.5836749682971276,
+      "td_loss": 1.0663371324539184,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 225,
+      "epsilon": 0.42,
+      "train_reward": 0.6171499689272605,
+      "td_loss": 1.0526090908050536,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 226,
+      "epsilon": 0.4187,
+      "train_reward": 0.4651999739499297,
+      "td_loss": 1.060370889902115,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 227,
+      "epsilon": 0.4175,
+      "train_reward": 0.616174970283173,
+      "td_loss": 1.0542426824569702,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 228,
+      "epsilon": 0.4163,
+      "train_reward": 0.6280299652647227,
+      "td_loss": 1.0679965126514435,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 229,
+      "epsilon": 0.415,
+      "train_reward": 0.4900299674435519,
+      "td_loss": 1.059773061275482,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 230,
+      "epsilon": 0.4138,
+      "train_reward": 0.6156799680925906,
+      "td_loss": 1.0519707560539246,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 231,
+      "epsilon": 0.4125,
+      "train_reward": 0.6515999649092555,
+      "td_loss": 1.0564951312541961,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 232,
+      "epsilon": 0.4113,
+      "train_reward": 0.5904049672931433,
+      "td_loss": 1.0699225890636443,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 233,
+      "epsilon": 0.41,
+      "train_reward": 0.6320249632652849,
+      "td_loss": 1.059781152009964,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 234,
+      "epsilon": 0.4088,
+      "train_reward": 0.6368399663711898,
+      "td_loss": 1.067776427268982,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 235,
+      "epsilon": 0.4075,
+      "train_reward": 0.5298199738375843,
+      "td_loss": 1.070487916469574,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 236,
+      "epsilon": 0.4062,
+      "train_reward": 0.6190849610790611,
+      "td_loss": 1.1110505878925323,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 237,
+      "epsilon": 0.405,
+      "train_reward": 0.4926699680858292,
+      "td_loss": 1.063305255174637,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 238,
+      "epsilon": 0.4037,
+      "train_reward": 0.5868299704929814,
+      "td_loss": 1.0829824614524841,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 239,
+      "epsilon": 0.4025,
+      "train_reward": 0.6979299721447751,
+      "td_loss": 1.069193776845932,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 240,
+      "epsilon": 0.4012,
+      "train_reward": 0.6379449659585953,
+      "td_loss": 1.0538776850700378,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 241,
+      "epsilon": 0.4,
+      "train_reward": 0.6374849685188383,
+      "td_loss": 1.0867032492160797,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 242,
+      "epsilon": 0.3987,
+      "train_reward": 0.569009970978368,
+      "td_loss": 1.066728537082672,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 243,
+      "epsilon": 0.3975,
+      "train_reward": 0.5783499719109386,
+      "td_loss": 1.0966973996162415,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 244,
+      "epsilon": 0.3962,
+      "train_reward": 0.6006199646228925,
+      "td_loss": 1.0595807087421418,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 245,
+      "epsilon": 0.395,
+      "train_reward": 0.5540899626316969,
+      "td_loss": 1.084748786687851,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 246,
+      "epsilon": 0.3937,
+      "train_reward": 0.6265099768305663,
+      "td_loss": 1.0672730910778045,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 247,
+      "epsilon": 0.3925,
+      "train_reward": 0.634009964603465,
+      "td_loss": 1.0944037270545959,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 248,
+      "epsilon": 0.3912,
+      "train_reward": 0.5647799735586159,
+      "td_loss": 1.0673070681095123,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 249,
+      "epsilon": 0.39,
+      "train_reward": 0.5373299718787894,
+      "td_loss": 1.0869958364963532,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 250,
+      "epsilon": 0.3887,
+      "train_reward": 0.6379899714468047,
+      "td_loss": 1.081297265291214,
+      "kl_loss": 0.0,
+      "eval": {
+        "mean_reward": 0.9045924544418231,
+        "kills": 119.4,
+        "deaths": 66.2,
+        "kd_ratio": 1.8036253776435045
+      }
+    },
+    {
+      "episode": 251,
+      "epsilon": 0.3875,
+      "train_reward": 0.6210999661311507,
+      "td_loss": 1.0757095968723298,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 252,
+      "epsilon": 0.3862,
+      "train_reward": 0.6292849694169127,
+      "td_loss": 1.068413712978363,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 253,
+      "epsilon": 0.385,
+      "train_reward": 0.585064968210645,
+      "td_loss": 1.0918691384792327,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 254,
+      "epsilon": 0.3837,
+      "train_reward": 0.5841849681758322,
+      "td_loss": 1.098575758934021,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 255,
+      "epsilon": 0.3825,
+      "train_reward": 0.6113899699202738,
+      "td_loss": 1.0754145276546478,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 256,
+      "epsilon": 0.3813,
+      "train_reward": 0.5767049703956582,
+      "td_loss": 1.0908732104301453,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 257,
+      "epsilon": 0.38,
+      "train_reward": 0.6713849691161886,
+      "td_loss": 1.070882065296173,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 258,
+      "epsilon": 0.3787,
+      "train_reward": 0.5917799718631431,
+      "td_loss": 1.0615872573852538,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 259,
+      "epsilon": 0.3775,
+      "train_reward": 0.5505749709927477,
+      "td_loss": 1.090150591135025,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 260,
+      "epsilon": 0.3762,
+      "train_reward": 0.6063699702895247,
+      "td_loss": 1.0709698295593262,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 261,
+      "epsilon": 0.375,
+      "train_reward": 0.5436549681797623,
+      "td_loss": 1.0962917947769164,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 262,
+      "epsilon": 0.3738,
+      "train_reward": 0.5435499710729346,
+      "td_loss": 1.0730517292022705,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 263,
+      "epsilon": 0.3725,
+      "train_reward": 0.5896549700223841,
+      "td_loss": 1.0639296913146972,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 264,
+      "epsilon": 0.3713,
+      "train_reward": 0.5711249683308415,
+      "td_loss": 1.0464551329612732,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 265,
+      "epsilon": 0.37,
+      "train_reward": 0.533339969147928,
+      "td_loss": 1.0889015519618988,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 266,
+      "epsilon": 0.3688,
+      "train_reward": 0.7624199695989955,
+      "td_loss": 1.0997168350219726,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 267,
+      "epsilon": 0.3675,
+      "train_reward": 0.5686099684773944,
+      "td_loss": 1.0637507474422454,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 268,
+      "epsilon": 0.3663,
+      "train_reward": 0.6156749689357821,
+      "td_loss": 1.0824367916584015,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 269,
+      "epsilon": 0.365,
+      "train_reward": 0.6287749689654447,
+      "td_loss": 1.0798834729194642,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 270,
+      "epsilon": 0.3637,
+      "train_reward": 0.6508349711890332,
+      "td_loss": 1.0849244117736816,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 271,
+      "epsilon": 0.3625,
+      "train_reward": 0.6502849681978113,
+      "td_loss": 1.0843880736827851,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 272,
+      "epsilon": 0.3612,
+      "train_reward": 0.661149968332611,
+      "td_loss": 1.1035114443302154,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 273,
+      "epsilon": 0.36,
+      "train_reward": 0.6111599636101164,
+      "td_loss": 1.0936597502231598,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 274,
+      "epsilon": 0.3588,
+      "train_reward": 0.6143049686681479,
+      "td_loss": 1.1146274757385255,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 275,
+      "epsilon": 0.3575,
+      "train_reward": 0.6772949700220487,
+      "td_loss": 1.1017998814582826,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 276,
+      "epsilon": 0.3563,
+      "train_reward": 0.6253549725702032,
+      "td_loss": 1.0808847153186798,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 277,
+      "epsilon": 0.355,
+      "train_reward": 0.622179969290737,
+      "td_loss": 1.098156522512436,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 278,
+      "epsilon": 0.3538,
+      "train_reward": 0.5944449704000726,
+      "td_loss": 1.1129911422729493,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 279,
+      "epsilon": 0.3525,
+      "train_reward": 0.6746699679060839,
+      "td_loss": 1.1045468819141389,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 280,
+      "epsilon": 0.3513,
+      "train_reward": 0.6942999685625546,
+      "td_loss": 1.092718815803528,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 281,
+      "epsilon": 0.35,
+      "train_reward": 0.592879971456714,
+      "td_loss": 1.1009445142745973,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 282,
+      "epsilon": 0.3488,
+      "train_reward": 0.6589449704508297,
+      "td_loss": 1.0938622653484344,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 283,
+      "epsilon": 0.3475,
+      "train_reward": 0.569364967639558,
+      "td_loss": 1.0987724947929383,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 284,
+      "epsilon": 0.3463,
+      "train_reward": 0.7183949703350663,
+      "td_loss": 1.0900646209716798,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 285,
+      "epsilon": 0.345,
+      "train_reward": 0.6133649771776981,
+      "td_loss": 1.1019595313072204,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 286,
+      "epsilon": 0.3437,
+      "train_reward": 0.6422999656037427,
+      "td_loss": 1.14587015748024,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 287,
+      "epsilon": 0.3425,
+      "train_reward": 0.7109999643359334,
+      "td_loss": 1.0922197139263152,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 288,
+      "epsilon": 0.3412,
+      "train_reward": 0.5454049716435838,
+      "td_loss": 1.107319062948227,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 289,
+      "epsilon": 0.34,
+      "train_reward": 0.6603899675910361,
+      "td_loss": 1.1119974839687348,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 290,
+      "epsilon": 0.3387,
+      "train_reward": 0.7328599704895169,
+      "td_loss": 1.0946497595310212,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 291,
+      "epsilon": 0.3375,
+      "train_reward": 0.6169699727883562,
+      "td_loss": 1.126390085220337,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 292,
+      "epsilon": 0.3362,
+      "train_reward": 0.6835349686071277,
+      "td_loss": 1.0934447860717773,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 293,
+      "epsilon": 0.335,
+      "train_reward": 0.634299965784885,
+      "td_loss": 1.1231021726131438,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 294,
+      "epsilon": 0.3337,
+      "train_reward": 0.6762549694324843,
+      "td_loss": 1.1307722747325897,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 295,
+      "epsilon": 0.3325,
+      "train_reward": 0.6724099728581495,
+      "td_loss": 1.0973736321926117,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 296,
+      "epsilon": 0.3313,
+      "train_reward": 0.6360649717901833,
+      "td_loss": 1.1243292725086211,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 297,
+      "epsilon": 0.33,
+      "train_reward": 0.5979799693799578,
+      "td_loss": 1.074724098443985,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 298,
+      "epsilon": 0.3288,
+      "train_reward": 0.7604499681852758,
+      "td_loss": 1.0679648268222808,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 299,
+      "epsilon": 0.3275,
+      "train_reward": 0.6878949789679609,
+      "td_loss": 1.107610318660736,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 300,
+      "epsilon": 0.3263,
+      "train_reward": 0.6232199714472517,
+      "td_loss": 1.1152704358100891,
+      "kl_loss": 0.0,
+      "eval": {
+        "mean_reward": 0.9258879734154325,
+        "kills": 122.2,
+        "deaths": 62.2,
+        "kd_ratio": 1.9646302250803858
+      }
+    },
+    {
+      "episode": 301,
+      "epsilon": 0.325,
+      "train_reward": 0.6838549690425861,
+      "td_loss": 1.1101683831214906,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 302,
+      "epsilon": 0.3237,
+      "train_reward": 0.6789799696300178,
+      "td_loss": 1.1112092745304107,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 303,
+      "epsilon": 0.3225,
+      "train_reward": 0.7374349682661705,
+      "td_loss": 1.0977076172828675,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 304,
+      "epsilon": 0.3212,
+      "train_reward": 0.6925299664027988,
+      "td_loss": 1.099918669462204,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 305,
+      "epsilon": 0.32,
+      "train_reward": 0.7488749687583186,
+      "td_loss": 1.1072736406326293,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 306,
+      "epsilon": 0.3187,
+      "train_reward": 0.6961699719238095,
+      "td_loss": 1.0942662394046783,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 307,
+      "epsilon": 0.3175,
+      "train_reward": 0.6842949634743855,
+      "td_loss": 1.102569855451584,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 308,
+      "epsilon": 0.3162,
+      "train_reward": 0.6648699698969722,
+      "td_loss": 1.1134855890274047,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 309,
+      "epsilon": 0.315,
+      "train_reward": 0.6574149657820817,
+      "td_loss": 1.1137363386154175,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 310,
+      "epsilon": 0.3138,
+      "train_reward": 0.7051649762655142,
+      "td_loss": 1.0919791305065154,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 311,
+      "epsilon": 0.3125,
+      "train_reward": 0.74563997016754,
+      "td_loss": 1.0826051998138428,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 312,
+      "epsilon": 0.3113,
+      "train_reward": 0.8293249669880606,
+      "td_loss": 1.1095978426933288,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 313,
+      "epsilon": 0.31,
+      "train_reward": 0.6885049666231499,
+      "td_loss": 1.0895249557495117,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 314,
+      "epsilon": 0.3088,
+      "train_reward": 0.6995549699733965,
+      "td_loss": 1.1005642569065095,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 315,
+      "epsilon": 0.3075,
+      "train_reward": 0.7086649759416468,
+      "td_loss": 1.0854286324977875,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 316,
+      "epsilon": 0.3063,
+      "train_reward": 0.6349149706051684,
+      "td_loss": 1.1000749790668487,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 317,
+      "epsilon": 0.305,
+      "train_reward": 0.7554999681119807,
+      "td_loss": 1.1118390786647796,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 318,
+      "epsilon": 0.3037,
+      "train_reward": 0.7541049709275831,
+      "td_loss": 1.1044046080112457,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 319,
+      "epsilon": 0.3025,
+      "train_reward": 0.6710849699936807,
+      "td_loss": 1.0845501685142518,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 320,
+      "epsilon": 0.3012,
+      "train_reward": 0.7637649715924636,
+      "td_loss": 1.1017091917991637,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 321,
+      "epsilon": 0.3,
+      "train_reward": 0.7520899634249508,
+      "td_loss": 1.1164377450942993,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 322,
+      "epsilon": 0.2988,
+      "train_reward": 0.5919149709446355,
+      "td_loss": 1.0868958282470702,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 323,
+      "epsilon": 0.2975,
+      "train_reward": 0.6908299670787528,
+      "td_loss": 1.1077074611186981,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 324,
+      "epsilon": 0.2963,
+      "train_reward": 0.7206299713090993,
+      "td_loss": 1.111667162179947,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 325,
+      "epsilon": 0.295,
+      "train_reward": 0.6220349684276152,
+      "td_loss": 1.1094695806503296,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 326,
+      "epsilon": 0.2938,
+      "train_reward": 0.7245349666138645,
+      "td_loss": 1.0935974657535552,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 327,
+      "epsilon": 0.2925,
+      "train_reward": 0.7096999711403623,
+      "td_loss": 1.1121466207504271,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 328,
+      "epsilon": 0.2913,
+      "train_reward": 0.6821699743461795,
+      "td_loss": 1.1194397246837615,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 329,
+      "epsilon": 0.29,
+      "train_reward": 0.8131799683277495,
+      "td_loss": 1.1186967253684998,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 330,
+      "epsilon": 0.2888,
+      "train_reward": 0.6887849734374322,
+      "td_loss": 1.101016639471054,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 331,
+      "epsilon": 0.2875,
+      "train_reward": 0.7200599743507337,
+      "td_loss": 1.108347475528717,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 332,
+      "epsilon": 0.2863,
+      "train_reward": 0.7671649728249759,
+      "td_loss": 1.1195783114433289,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 333,
+      "epsilon": 0.285,
+      "train_reward": 0.7997199708968401,
+      "td_loss": 1.106617579460144,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 334,
+      "epsilon": 0.2838,
+      "train_reward": 0.7030199676775374,
+      "td_loss": 1.1126536178588866,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 335,
+      "epsilon": 0.2825,
+      "train_reward": 0.571684975521639,
+      "td_loss": 1.1093727552890777,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 336,
+      "epsilon": 0.2812,
+      "train_reward": 0.7724149706016761,
+      "td_loss": 1.104603989124298,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 337,
+      "epsilon": 0.28,
+      "train_reward": 0.753444969758857,
+      "td_loss": 1.1155677509307862,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 338,
+      "epsilon": 0.2787,
+      "train_reward": 0.8684649672568776,
+      "td_loss": 1.115637220144272,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 339,
+      "epsilon": 0.2775,
+      "train_reward": 0.7215849739313126,
+      "td_loss": 1.1353876936435698,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 340,
+      "epsilon": 0.2762,
+      "train_reward": 0.7080549687566235,
+      "td_loss": 1.0916194021701813,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 341,
+      "epsilon": 0.275,
+      "train_reward": 0.8032849743589758,
+      "td_loss": 1.1111655557155609,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 342,
+      "epsilon": 0.2737,
+      "train_reward": 0.6510049711447209,
+      "td_loss": 1.1129760873317718,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 343,
+      "epsilon": 0.2725,
+      "train_reward": 0.6854399670101702,
+      "td_loss": 1.1294876992702485,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 344,
+      "epsilon": 0.2713,
+      "train_reward": 0.6950249725196045,
+      "td_loss": 1.1040553343296051,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 345,
+      "epsilon": 0.27,
+      "train_reward": 0.7618199711060152,
+      "td_loss": 1.1394486105442048,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 346,
+      "epsilon": 0.2688,
+      "train_reward": 0.8142499698733445,
+      "td_loss": 1.097010887861252,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 347,
+      "epsilon": 0.2675,
+      "train_reward": 0.7105299661913886,
+      "td_loss": 1.1143898713588714,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 348,
+      "epsilon": 0.2663,
+      "train_reward": 0.7336649711814244,
+      "td_loss": 1.1167480552196503,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 349,
+      "epsilon": 0.265,
+      "train_reward": 0.7575599697011057,
+      "td_loss": 1.1080291557312012,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 350,
+      "epsilon": 0.2638,
+      "train_reward": 0.7693349729233887,
+      "td_loss": 1.091744793653488,
+      "kl_loss": 0.0,
+      "eval": {
+        "mean_reward": 0.9693329742148054,
+        "kills": 128.0,
+        "deaths": 69.0,
+        "kd_ratio": 1.855072463768116
+      }
+    },
+    {
+      "episode": 351,
+      "epsilon": 0.2625,
+      "train_reward": 0.7966699658287689,
+      "td_loss": 1.1178415381908418,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 352,
+      "epsilon": 0.2612,
+      "train_reward": 0.747284968214808,
+      "td_loss": 1.0984671020507812,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 353,
+      "epsilon": 0.26,
+      "train_reward": 0.6900349651044234,
+      "td_loss": 1.1147443163394928,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 354,
+      "epsilon": 0.2587,
+      "train_reward": 0.7774249754252378,
+      "td_loss": 1.1204891622066497,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 355,
+      "epsilon": 0.2575,
+      "train_reward": 0.7760599710908719,
+      "td_loss": 1.1147542119026184,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 356,
+      "epsilon": 0.2562,
+      "train_reward": 0.7864399745792616,
+      "td_loss": 1.0973254370689391,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 357,
+      "epsilon": 0.255,
+      "train_reward": 0.7801499735028483,
+      "td_loss": 1.1132883858680724,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 358,
+      "epsilon": 0.2538,
+      "train_reward": 0.821314965528436,
+      "td_loss": 1.1203494036197663,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 359,
+      "epsilon": 0.2525,
+      "train_reward": 0.817679971922189,
+      "td_loss": 1.122493450641632,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 360,
+      "epsilon": 0.2513,
+      "train_reward": 0.7596949697844684,
+      "td_loss": 1.1202175962924956,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 361,
+      "epsilon": 0.25,
+      "train_reward": 0.7841249690076801,
+      "td_loss": 1.1221691012382506,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 362,
+      "epsilon": 0.2488,
+      "train_reward": 0.8049799592513591,
+      "td_loss": 1.1246406030654907,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 363,
+      "epsilon": 0.2475,
+      "train_reward": 0.7415049647726119,
+      "td_loss": 1.0946030461788177,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 364,
+      "epsilon": 0.2463,
+      "train_reward": 0.8541199681907892,
+      "td_loss": 1.107681279182434,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 365,
+      "epsilon": 0.245,
+      "train_reward": 0.7815499659022316,
+      "td_loss": 1.1042611706256866,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 366,
+      "epsilon": 0.2438,
+      "train_reward": 0.7854349687998183,
+      "td_loss": 1.1240341866016388,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 367,
+      "epsilon": 0.2425,
+      "train_reward": 0.7802399736188818,
+      "td_loss": 1.0975704109668731,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 368,
+      "epsilon": 0.2412,
+      "train_reward": 0.7703849755530245,
+      "td_loss": 1.1182156252861022,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 369,
+      "epsilon": 0.24,
+      "train_reward": 0.705809970155824,
+      "td_loss": 1.1212295711040496,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 370,
+      "epsilon": 0.2388,
+      "train_reward": 0.8660999704524874,
+      "td_loss": 1.0927109372615815,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 371,
+      "epsilon": 0.2375,
+      "train_reward": 0.8651749754790217,
+      "td_loss": 1.1058207404613496,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 372,
+      "epsilon": 0.2363,
+      "train_reward": 0.8271649671648629,
+      "td_loss": 1.0984322476387023,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 373,
+      "epsilon": 0.235,
+      "train_reward": 0.761979971982073,
+      "td_loss": 1.1200631082057952,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 374,
+      "epsilon": 0.2338,
+      "train_reward": 0.8775399728119373,
+      "td_loss": 1.115750105381012,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 375,
+      "epsilon": 0.2325,
+      "train_reward": 0.7264299709186889,
+      "td_loss": 1.0909576892852784,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 376,
+      "epsilon": 0.2313,
+      "train_reward": 0.8852749706362374,
+      "td_loss": 1.1092128789424895,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 377,
+      "epsilon": 0.23,
+      "train_reward": 0.8358199697732925,
+      "td_loss": 1.1370847940444946,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 378,
+      "epsilon": 0.2288,
+      "train_reward": 0.7477849739603698,
+      "td_loss": 1.0916421401500702,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 379,
+      "epsilon": 0.2275,
+      "train_reward": 0.912394969984889,
+      "td_loss": 1.0999951541423798,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 380,
+      "epsilon": 0.2263,
+      "train_reward": 0.8164199719589669,
+      "td_loss": 1.1276453733444214,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 381,
+      "epsilon": 0.225,
+      "train_reward": 0.7148849789565429,
+      "td_loss": 1.1084800493717193,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 382,
+      "epsilon": 0.2238,
+      "train_reward": 0.8676299690757878,
+      "td_loss": 1.0918606162071227,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 383,
+      "epsilon": 0.2225,
+      "train_reward": 0.7793349684448913,
+      "td_loss": 1.130780143737793,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 384,
+      "epsilon": 0.2213,
+      "train_reward": 0.7441949735290837,
+      "td_loss": 1.1168407678604126,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 385,
+      "epsilon": 0.22,
+      "train_reward": 0.7761999715212733,
+      "td_loss": 1.1057523250579835,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 386,
+      "epsilon": 0.2188,
+      "train_reward": 0.8048749715392478,
+      "td_loss": 1.124801926612854,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 387,
+      "epsilon": 0.2175,
+      "train_reward": 0.7667549674829934,
+      "td_loss": 1.1247597968578338,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 388,
+      "epsilon": 0.2162,
+      "train_reward": 0.8762149707973004,
+      "td_loss": 1.1327089488506317,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 389,
+      "epsilon": 0.215,
+      "train_reward": 0.7655699676042422,
+      "td_loss": 1.1183573126792907,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 390,
+      "epsilon": 0.2137,
+      "train_reward": 0.868964973432012,
+      "td_loss": 1.1012343215942382,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 391,
+      "epsilon": 0.2125,
+      "train_reward": 0.7928399718692526,
+      "td_loss": 1.131492348909378,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 392,
+      "epsilon": 0.2113,
+      "train_reward": 0.8469349823053927,
+      "td_loss": 1.110989408493042,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 393,
+      "epsilon": 0.21,
+      "train_reward": 0.8607799693499691,
+      "td_loss": 1.1247568726539612,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 394,
+      "epsilon": 0.2088,
+      "train_reward": 0.8832649713312276,
+      "td_loss": 1.1173344027996064,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 395,
+      "epsilon": 0.2075,
+      "train_reward": 0.8237699715117924,
+      "td_loss": 1.1188633048534393,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 396,
+      "epsilon": 0.2063,
+      "train_reward": 0.7711999731766991,
+      "td_loss": 1.1439566278457642,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 397,
+      "epsilon": 0.205,
+      "train_reward": 0.8017949704872445,
+      "td_loss": 1.1315214669704436,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 398,
+      "epsilon": 0.2038,
+      "train_reward": 0.8554899715841748,
+      "td_loss": 1.1356512761116029,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 399,
+      "epsilon": 0.2025,
+      "train_reward": 0.8719999716314487,
+      "td_loss": 1.1255736756324768,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 400,
+      "epsilon": 0.2012,
+      "train_reward": 0.7905649780295789,
+      "td_loss": 1.131423954963684,
+      "kl_loss": 0.0,
+      "eval": {
+        "mean_reward": 1.0132569763283246,
+        "kills": 132.8,
+        "deaths": 63.6,
+        "kd_ratio": 2.088050314465409
+      }
+    },
+    {
+      "episode": 401,
+      "epsilon": 0.2,
+      "train_reward": 0.7878899722639471,
+      "td_loss": 1.1200985944271087,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 402,
+      "epsilon": 0.1987,
+      "train_reward": 0.7749199756979942,
+      "td_loss": 1.1403322196006775,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 403,
+      "epsilon": 0.1975,
+      "train_reward": 0.8559399739280343,
+      "td_loss": 1.110181919336319,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 404,
+      "epsilon": 0.1963,
+      "train_reward": 0.8242199706216343,
+      "td_loss": 1.1076864051818847,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 405,
+      "epsilon": 0.195,
+      "train_reward": 0.7922899740270805,
+      "td_loss": 1.1349974834918977,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 406,
+      "epsilon": 0.1937,
+      "train_reward": 0.8383999806619249,
+      "td_loss": 1.1133306539058685,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 407,
+      "epsilon": 0.1925,
+      "train_reward": 0.9174449748103507,
+      "td_loss": 1.1107003438472747,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 408,
+      "epsilon": 0.1913,
+      "train_reward": 0.8517299740912858,
+      "td_loss": 1.1298231995105743,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 409,
+      "epsilon": 0.19,
+      "train_reward": 0.8340449758968316,
+      "td_loss": 1.1251974868774415,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 410,
+      "epsilon": 0.1888,
+      "train_reward": 0.7728799709666054,
+      "td_loss": 1.1334903991222383,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 411,
+      "epsilon": 0.1875,
+      "train_reward": 0.8150599713088014,
+      "td_loss": 1.1050144803524018,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 412,
+      "epsilon": 0.1863,
+      "train_reward": 0.9191099717677571,
+      "td_loss": 1.0978627336025237,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 413,
+      "epsilon": 0.185,
+      "train_reward": 0.8006149809865747,
+      "td_loss": 1.1126166462898255,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 414,
+      "epsilon": 0.1838,
+      "train_reward": 0.8880049745412544,
+      "td_loss": 1.1176324963569642,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 415,
+      "epsilon": 0.1825,
+      "train_reward": 0.884634973926004,
+      "td_loss": 1.1234639537334443,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 416,
+      "epsilon": 0.1813,
+      "train_reward": 0.9318299646675586,
+      "td_loss": 1.1354924619197846,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 417,
+      "epsilon": 0.18,
+      "train_reward": 0.8278799667465501,
+      "td_loss": 1.1245286750793457,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 418,
+      "epsilon": 0.1787,
+      "train_reward": 0.889034970413195,
+      "td_loss": 1.1463107943534852,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 419,
+      "epsilon": 0.1775,
+      "train_reward": 0.8294199670990929,
+      "td_loss": 1.1179701125621795,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 420,
+      "epsilon": 0.1763,
+      "train_reward": 0.815469973362051,
+      "td_loss": 1.1441197156906129,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 421,
+      "epsilon": 0.175,
+      "train_reward": 0.8385999722243287,
+      "td_loss": 1.1139274168014526,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 422,
+      "epsilon": 0.1738,
+      "train_reward": 0.8209549778874498,
+      "td_loss": 1.1349056339263917,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 423,
+      "epsilon": 0.1725,
+      "train_reward": 0.8479299758770503,
+      "td_loss": 1.1252916491031646,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 424,
+      "epsilon": 0.1713,
+      "train_reward": 0.7915949768759311,
+      "td_loss": 1.1231465554237365,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 425,
+      "epsilon": 0.17,
+      "train_reward": 0.9551249717152678,
+      "td_loss": 1.1300185000896454,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 426,
+      "epsilon": 0.1688,
+      "train_reward": 0.9602949693473056,
+      "td_loss": 1.1094100713729858,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 427,
+      "epsilon": 0.1675,
+      "train_reward": 0.8485899724671617,
+      "td_loss": 1.1434420561790466,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 428,
+      "epsilon": 0.1663,
+      "train_reward": 0.952554976043757,
+      "td_loss": 1.1180039024353028,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 429,
+      "epsilon": 0.165,
+      "train_reward": 0.9449449757905677,
+      "td_loss": 1.103613578081131,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 430,
+      "epsilon": 0.1638,
+      "train_reward": 0.8836799721419811,
+      "td_loss": 1.1010430240631104,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 431,
+      "epsilon": 0.1625,
+      "train_reward": 0.9875699713826179,
+      "td_loss": 1.1225957190990448,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 432,
+      "epsilon": 0.1613,
+      "train_reward": 0.9036449774389621,
+      "td_loss": 1.1277163982391358,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 433,
+      "epsilon": 0.16,
+      "train_reward": 0.9024849753896705,
+      "td_loss": 1.1193783116340636,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 434,
+      "epsilon": 0.1588,
+      "train_reward": 1.0569949798763263,
+      "td_loss": 1.117961494922638,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 435,
+      "epsilon": 0.1575,
+      "train_reward": 0.9635899819433689,
+      "td_loss": 1.1144093596935272,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 436,
+      "epsilon": 0.1562,
+      "train_reward": 0.9258999724453315,
+      "td_loss": 1.1158797585964202,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 437,
+      "epsilon": 0.155,
+      "train_reward": 0.8018749765807297,
+      "td_loss": 1.1407937979698182,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 438,
+      "epsilon": 0.1538,
+      "train_reward": 0.9025199763476849,
+      "td_loss": 1.1125159299373626,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 439,
+      "epsilon": 0.1525,
+      "train_reward": 0.9665599754452705,
+      "td_loss": 1.116962546110153,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 440,
+      "epsilon": 0.1512,
+      "train_reward": 0.8864949760469608,
+      "td_loss": 1.1133706414699553,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 441,
+      "epsilon": 0.15,
+      "train_reward": 0.9576399737747852,
+      "td_loss": 1.125056117773056,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 442,
+      "epsilon": 0.1488,
+      "train_reward": 0.8956649753125384,
+      "td_loss": 1.112933222055435,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 443,
+      "epsilon": 0.1475,
+      "train_reward": 0.9626799712434877,
+      "td_loss": 1.1151639580726624,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 444,
+      "epsilon": 0.1463,
+      "train_reward": 0.8898849701881408,
+      "td_loss": 1.1379756343364715,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 445,
+      "epsilon": 0.145,
+      "train_reward": 0.857419966480229,
+      "td_loss": 1.1466445410251618,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 446,
+      "epsilon": 0.1438,
+      "train_reward": 1.0584749729931355,
+      "td_loss": 1.1573881387710572,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 447,
+      "epsilon": 0.1425,
+      "train_reward": 0.9192599830194377,
+      "td_loss": 1.1345817720890046,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 448,
+      "epsilon": 0.1412,
+      "train_reward": 0.9216499683260918,
+      "td_loss": 1.1408033490180969,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 449,
+      "epsilon": 0.14,
+      "train_reward": 1.0326399777899495,
+      "td_loss": 1.1628434264659882,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 450,
+      "epsilon": 0.1388,
+      "train_reward": 0.897884971855674,
+      "td_loss": 1.1544639086723327,
+      "kl_loss": 0.0,
+      "eval": {
+        "mean_reward": 0.9758034754892579,
+        "kills": 128.0,
+        "deaths": 57.6,
+        "kd_ratio": 2.2222222222222223
+      }
+    },
+    {
+      "episode": 451,
+      "epsilon": 0.1375,
+      "train_reward": 0.8517799706943333,
+      "td_loss": 1.1448715913295746,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 452,
+      "epsilon": 0.1362,
+      "train_reward": 0.8039949765033089,
+      "td_loss": 1.1603647661209107,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 453,
+      "epsilon": 0.135,
+      "train_reward": 0.9773049796069972,
+      "td_loss": 1.1128727662563325,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 454,
+      "epsilon": 0.1338,
+      "train_reward": 0.9331799738958944,
+      "td_loss": 1.1344939219951629,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 455,
+      "epsilon": 0.1325,
+      "train_reward": 0.9970149757177569,
+      "td_loss": 1.13626260638237,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 456,
+      "epsilon": 0.1313,
+      "train_reward": 0.9360899783030618,
+      "td_loss": 1.1717677760124205,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 457,
+      "epsilon": 0.13,
+      "train_reward": 0.944429978877306,
+      "td_loss": 1.175898277759552,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 458,
+      "epsilon": 0.1288,
+      "train_reward": 0.9402549818530679,
+      "td_loss": 1.1629321324825286,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 459,
+      "epsilon": 0.1275,
+      "train_reward": 0.8794649714231491,
+      "td_loss": 1.1456187546253205,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 460,
+      "epsilon": 0.1263,
+      "train_reward": 0.8035999755118973,
+      "td_loss": 1.1403186345100402,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 461,
+      "epsilon": 0.125,
+      "train_reward": 1.0022249726951122,
+      "td_loss": 1.1470578479766846,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 462,
+      "epsilon": 0.1238,
+      "train_reward": 0.9526299715042115,
+      "td_loss": 1.1530607700347901,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 463,
+      "epsilon": 0.1225,
+      "train_reward": 1.0039799810945989,
+      "td_loss": 1.1418448352813722,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 464,
+      "epsilon": 0.1213,
+      "train_reward": 0.949219978407491,
+      "td_loss": 1.1656629633903504,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 465,
+      "epsilon": 0.12,
+      "train_reward": 1.0377149714308325,
+      "td_loss": 1.158354194164276,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 466,
+      "epsilon": 0.1188,
+      "train_reward": 0.7130299796536564,
+      "td_loss": 1.1705841875076295,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 467,
+      "epsilon": 0.1175,
+      "train_reward": 0.8177049803046975,
+      "td_loss": 1.1345309865474702,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 468,
+      "epsilon": 0.1162,
+      "train_reward": 0.8751599719934166,
+      "td_loss": 1.1591412436962127,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 469,
+      "epsilon": 0.115,
+      "train_reward": 0.9360899851913564,
+      "td_loss": 1.1619752848148346,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 470,
+      "epsilon": 0.1138,
+      "train_reward": 0.9152249740366823,
+      "td_loss": 1.1838765001296998,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 471,
+      "epsilon": 0.1125,
+      "train_reward": 1.005669973953627,
+      "td_loss": 1.1847208547592163,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 472,
+      "epsilon": 0.1113,
+      "train_reward": 0.9131149733439088,
+      "td_loss": 1.1589729416370391,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 473,
+      "epsilon": 0.11,
+      "train_reward": 0.9488799771643244,
+      "td_loss": 1.186044124364853,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 474,
+      "epsilon": 0.1088,
+      "train_reward": 1.0482199745730032,
+      "td_loss": 1.1695406675338744,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 475,
+      "epsilon": 0.1075,
+      "train_reward": 0.9268899730034172,
+      "td_loss": 1.1586101627349854,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 476,
+      "epsilon": 0.1063,
+      "train_reward": 0.8815949754149187,
+      "td_loss": 1.172549295425415,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 477,
+      "epsilon": 0.105,
+      "train_reward": 0.9369399693608284,
+      "td_loss": 1.1623204636573792,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 478,
+      "epsilon": 0.1038,
+      "train_reward": 0.9285949793865439,
+      "td_loss": 1.1352993500232698,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 479,
+      "epsilon": 0.1025,
+      "train_reward": 0.9503399779007304,
+      "td_loss": 1.14116796374321,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 480,
+      "epsilon": 0.1013,
+      "train_reward": 0.820069977948442,
+      "td_loss": 1.148367383480072,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 481,
+      "epsilon": 0.1,
+      "train_reward": 0.9592799726873636,
+      "td_loss": 1.1776131463050843,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 482,
+      "epsilon": 0.0988,
+      "train_reward": 0.9851699809927958,
+      "td_loss": 1.1406174838542937,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 483,
+      "epsilon": 0.0975,
+      "train_reward": 1.033204975319095,
+      "td_loss": 1.1508679115772247,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 484,
+      "epsilon": 0.0963,
+      "train_reward": 0.9301799704984296,
+      "td_loss": 1.1389505529403687,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 485,
+      "epsilon": 0.095,
+      "train_reward": 0.988269970479887,
+      "td_loss": 1.1573329508304595,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 486,
+      "epsilon": 0.0938,
+      "train_reward": 0.9346999806794338,
+      "td_loss": 1.1525890219211579,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 487,
+      "epsilon": 0.0925,
+      "train_reward": 1.015154974013567,
+      "td_loss": 1.1628055655956269,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 488,
+      "epsilon": 0.0913,
+      "train_reward": 0.901429979542736,
+      "td_loss": 1.1706595277786256,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 489,
+      "epsilon": 0.09,
+      "train_reward": 0.8950549727445468,
+      "td_loss": 1.1600137090682983,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 490,
+      "epsilon": 0.0887,
+      "train_reward": 0.8955299735045992,
+      "td_loss": 1.140974589586258,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 491,
+      "epsilon": 0.0875,
+      "train_reward": 1.0423399767279624,
+      "td_loss": 1.1443921911716461,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 492,
+      "epsilon": 0.0863,
+      "train_reward": 1.019039972871542,
+      "td_loss": 1.1484597063064574,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 493,
+      "epsilon": 0.085,
+      "train_reward": 0.960944976657629,
+      "td_loss": 1.169833381175995,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 494,
+      "epsilon": 0.0838,
+      "train_reward": 0.9998549764160998,
+      "td_loss": 1.1656565713882445,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 495,
+      "epsilon": 0.0825,
+      "train_reward": 1.041269969791174,
+      "td_loss": 1.1536982309818269,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 496,
+      "epsilon": 0.0813,
+      "train_reward": 0.9410049852298107,
+      "td_loss": 1.172856981754303,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 497,
+      "epsilon": 0.08,
+      "train_reward": 1.057749981113011,
+      "td_loss": 1.1548811089992523,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 498,
+      "epsilon": 0.0787,
+      "train_reward": 0.9786899622390046,
+      "td_loss": 1.1609110379219054,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 499,
+      "epsilon": 0.0775,
+      "train_reward": 1.01270497064339,
+      "td_loss": 1.1681016206741333,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 500,
+      "epsilon": 0.0763,
+      "train_reward": 0.9923199774324893,
+      "td_loss": 1.1583089578151702,
+      "kl_loss": 0.0,
+      "eval": {
+        "mean_reward": 1.013813979690196,
+        "kills": 132.8,
+        "deaths": 61.0,
+        "kd_ratio": 2.177049180327869
+      }
+    },
+    {
+      "episode": 501,
+      "epsilon": 0.075,
+      "train_reward": 1.080309977856232,
+      "td_loss": 1.1598103988170623,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 502,
+      "epsilon": 0.0737,
+      "train_reward": 0.9332749740139116,
+      "td_loss": 1.1690556180477143,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 503,
+      "epsilon": 0.0725,
+      "train_reward": 0.9711599804775324,
+      "td_loss": 1.1806226778030395,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 504,
+      "epsilon": 0.0713,
+      "train_reward": 0.9268649819493294,
+      "td_loss": 1.1858185815811157,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 505,
+      "epsilon": 0.07,
+      "train_reward": 1.0056849745765795,
+      "td_loss": 1.174738129377365,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 506,
+      "epsilon": 0.0688,
+      "train_reward": 1.1082449730997905,
+      "td_loss": 1.1800572347640992,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 507,
+      "epsilon": 0.0675,
+      "train_reward": 0.996354978105519,
+      "td_loss": 1.1660764122009277,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 508,
+      "epsilon": 0.0663,
+      "train_reward": 1.0533949741348625,
+      "td_loss": 1.1700584840774537,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 509,
+      "epsilon": 0.065,
+      "train_reward": 0.9978899808228016,
+      "td_loss": 1.1810212540626526,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 510,
+      "epsilon": 0.0638,
+      "train_reward": 1.0379499860317447,
+      "td_loss": 1.1721128582954408,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 511,
+      "epsilon": 0.0625,
+      "train_reward": 0.9625999750406481,
+      "td_loss": 1.179254846572876,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 512,
+      "epsilon": 0.0613,
+      "train_reward": 0.9912199743976816,
+      "td_loss": 1.2025698518753052,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 513,
+      "epsilon": 0.06,
+      "train_reward": 0.9936849762813654,
+      "td_loss": 1.183539810180664,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 514,
+      "epsilon": 0.0587,
+      "train_reward": 1.0161749736219645,
+      "td_loss": 1.1794628262519837,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 515,
+      "epsilon": 0.0575,
+      "train_reward": 1.0852449708851055,
+      "td_loss": 1.1731606018543244,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 516,
+      "epsilon": 0.0563,
+      "train_reward": 0.9341999796032906,
+      "td_loss": 1.1847178363800048,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 517,
+      "epsilon": 0.055,
+      "train_reward": 1.013299983588513,
+      "td_loss": 1.1752300798892974,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 518,
+      "epsilon": 0.0538,
+      "train_reward": 0.8987499776692129,
+      "td_loss": 1.1751571464538575,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 519,
+      "epsilon": 0.0525,
+      "train_reward": 0.8780799756292254,
+      "td_loss": 1.2100152039527894,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 520,
+      "epsilon": 0.0513,
+      "train_reward": 0.9924749785696622,
+      "td_loss": 1.1834948945045471,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 521,
+      "epsilon": 0.05,
+      "train_reward": 1.079549974349793,
+      "td_loss": 1.1804794788360595,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 522,
+      "epsilon": 0.05,
+      "train_reward": 1.0353099850029686,
+      "td_loss": 1.205447016954422,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 523,
+      "epsilon": 0.05,
+      "train_reward": 1.0693899716436863,
+      "td_loss": 1.1804786038398742,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 524,
+      "epsilon": 0.05,
+      "train_reward": 1.0249599832925014,
+      "td_loss": 1.187003254890442,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 525,
+      "epsilon": 0.05,
+      "train_reward": 0.8835499664908275,
+      "td_loss": 1.185564363002777,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 526,
+      "epsilon": 0.05,
+      "train_reward": 1.018449974656105,
+      "td_loss": 1.1810324788093567,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 527,
+      "epsilon": 0.05,
+      "train_reward": 0.9974049813603051,
+      "td_loss": 1.1947357320785523,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 528,
+      "epsilon": 0.05,
+      "train_reward": 0.9977199733024463,
+      "td_loss": 1.1588237690925598,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 529,
+      "epsilon": 0.05,
+      "train_reward": 0.9722049736336339,
+      "td_loss": 1.204099566936493,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 530,
+      "epsilon": 0.05,
+      "train_reward": 0.967334978855215,
+      "td_loss": 1.1693777656555175,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 531,
+      "epsilon": 0.05,
+      "train_reward": 1.046229979863856,
+      "td_loss": 1.1677179217338562,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 532,
+      "epsilon": 0.05,
+      "train_reward": 1.0681699789420236,
+      "td_loss": 1.1911788272857666,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 533,
+      "epsilon": 0.05,
+      "train_reward": 0.9487749773031101,
+      "td_loss": 1.1716551828384398,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 534,
+      "epsilon": 0.05,
+      "train_reward": 1.1281949745095334,
+      "td_loss": 1.1798915028572083,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 535,
+      "epsilon": 0.05,
+      "train_reward": 0.9451199836388696,
+      "td_loss": 1.1835515761375428,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 536,
+      "epsilon": 0.05,
+      "train_reward": 0.9897949816496111,
+      "td_loss": 1.1965252161026,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 537,
+      "epsilon": 0.05,
+      "train_reward": 1.0434449797868728,
+      "td_loss": 1.15618839263916,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 538,
+      "epsilon": 0.05,
+      "train_reward": 1.0554399732802995,
+      "td_loss": 1.1825927412509918,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 539,
+      "epsilon": 0.05,
+      "train_reward": 1.0253599813580514,
+      "td_loss": 1.1908018279075623,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 540,
+      "epsilon": 0.05,
+      "train_reward": 1.1732749854237772,
+      "td_loss": 1.1788616251945496,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 541,
+      "epsilon": 0.05,
+      "train_reward": 1.083829974681139,
+      "td_loss": 1.1901464319229127,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 542,
+      "epsilon": 0.05,
+      "train_reward": 0.9628999791597016,
+      "td_loss": 1.1728914880752563,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 543,
+      "epsilon": 0.05,
+      "train_reward": 1.0266499655158259,
+      "td_loss": 1.1668763840198517,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 544,
+      "epsilon": 0.05,
+      "train_reward": 1.0562149826739915,
+      "td_loss": 1.1524463129043578,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 545,
+      "epsilon": 0.05,
+      "train_reward": 1.0766149830818177,
+      "td_loss": 1.1798444128036498,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 546,
+      "epsilon": 0.05,
+      "train_reward": 1.0513999875937587,
+      "td_loss": 1.16456964969635,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 547,
+      "epsilon": 0.05,
+      "train_reward": 1.0147899736021646,
+      "td_loss": 1.1702606606483459,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 548,
+      "epsilon": 0.05,
+      "train_reward": 0.9698549770435784,
+      "td_loss": 1.186390882730484,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 549,
+      "epsilon": 0.05,
+      "train_reward": 1.1029899764060973,
+      "td_loss": 1.1681116938591003,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 550,
+      "epsilon": 0.05,
+      "train_reward": 0.9166399845480919,
+      "td_loss": 1.1870355486869812,
+      "kl_loss": 0.0,
+      "eval": {
+        "mean_reward": 1.0505819824800127,
+        "kills": 137.6,
+        "deaths": 60.6,
+        "kd_ratio": 2.2706270627062706
+      }
+    },
+    {
+      "episode": 551,
+      "epsilon": 0.05,
+      "train_reward": 0.9338149751082528,
+      "td_loss": 1.1775360250473021,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 552,
+      "epsilon": 0.05,
+      "train_reward": 0.9835099809919484,
+      "td_loss": 1.2163886165618896,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 553,
+      "epsilon": 0.05,
+      "train_reward": 0.9699399791436736,
+      "td_loss": 1.1951850056648254,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 554,
+      "epsilon": 0.05,
+      "train_reward": 1.0729849805356935,
+      "td_loss": 1.1825188827514648,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 555,
+      "epsilon": 0.05,
+      "train_reward": 1.01995497473632,
+      "td_loss": 1.2016021203994751,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 556,
+      "epsilon": 0.05,
+      "train_reward": 1.1028449850634205,
+      "td_loss": 1.191267145872116,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 557,
+      "epsilon": 0.05,
+      "train_reward": 1.0624399818037638,
+      "td_loss": 1.1901542520523072,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 558,
+      "epsilon": 0.05,
+      "train_reward": 0.9928799877618439,
+      "td_loss": 1.1742390286922455,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 559,
+      "epsilon": 0.05,
+      "train_reward": 0.9692549842596054,
+      "td_loss": 1.1822238612174987,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 560,
+      "epsilon": 0.05,
+      "train_reward": 0.9303149715065956,
+      "td_loss": 1.2004117798805236,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 561,
+      "epsilon": 0.05,
+      "train_reward": 1.0065849780500866,
+      "td_loss": 1.1737144827842712,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 562,
+      "epsilon": 0.05,
+      "train_reward": 0.9958949784294236,
+      "td_loss": 1.1977658987045288,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 563,
+      "epsilon": 0.05,
+      "train_reward": 0.9194649790227413,
+      "td_loss": 1.2032126665115357,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 564,
+      "epsilon": 0.05,
+      "train_reward": 1.0233999758318533,
+      "td_loss": 1.1545059013366699,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 565,
+      "epsilon": 0.05,
+      "train_reward": 1.1494049852655734,
+      "td_loss": 1.1920245826244353,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 566,
+      "epsilon": 0.05,
+      "train_reward": 1.1159049717069138,
+      "td_loss": 1.175066307783127,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 567,
+      "epsilon": 0.05,
+      "train_reward": 0.9669349827058613,
+      "td_loss": 1.2124192547798156,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 568,
+      "epsilon": 0.05,
+      "train_reward": 1.0505499747395515,
+      "td_loss": 1.1826904010772705,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 569,
+      "epsilon": 0.05,
+      "train_reward": 0.9380449781205971,
+      "td_loss": 1.1923514318466186,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 570,
+      "epsilon": 0.05,
+      "train_reward": 0.9978249818505719,
+      "td_loss": 1.195852006673813,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 571,
+      "epsilon": 0.05,
+      "train_reward": 1.0775349825830198,
+      "td_loss": 1.1954771971702576,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 572,
+      "epsilon": 0.05,
+      "train_reward": 1.0045649789273738,
+      "td_loss": 1.2153147792816161,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 573,
+      "epsilon": 0.05,
+      "train_reward": 1.0644699780410156,
+      "td_loss": 1.1944966673851014,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 574,
+      "epsilon": 0.05,
+      "train_reward": 1.063959980159998,
+      "td_loss": 1.1807695591449738,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 575,
+      "epsilon": 0.05,
+      "train_reward": 0.9342649768223055,
+      "td_loss": 1.1940550351142882,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 576,
+      "epsilon": 0.05,
+      "train_reward": 1.0187449826474768,
+      "td_loss": 1.1960491681098937,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 577,
+      "epsilon": 0.05,
+      "train_reward": 1.0831399842014071,
+      "td_loss": 1.2009641551971435,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 578,
+      "epsilon": 0.05,
+      "train_reward": 1.0794749803841115,
+      "td_loss": 1.2028775441646575,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 579,
+      "epsilon": 0.05,
+      "train_reward": 1.0681699748546816,
+      "td_loss": 1.2055208563804627,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 580,
+      "epsilon": 0.05,
+      "train_reward": 1.0347999809042085,
+      "td_loss": 1.196972793340683,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 581,
+      "epsilon": 0.05,
+      "train_reward": 0.8985199777560774,
+      "td_loss": 1.1978130006790162,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 582,
+      "epsilon": 0.05,
+      "train_reward": 1.1123299759626388,
+      "td_loss": 1.2259397673606873,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 583,
+      "epsilon": 0.05,
+      "train_reward": 1.0571499843895436,
+      "td_loss": 1.2041972970962525,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 584,
+      "epsilon": 0.05,
+      "train_reward": 1.0528699792921543,
+      "td_loss": 1.2034764504432678,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 585,
+      "epsilon": 0.05,
+      "train_reward": 1.0839949854568112,
+      "td_loss": 1.2270536017417908,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 586,
+      "epsilon": 0.05,
+      "train_reward": 1.0492749819904565,
+      "td_loss": 1.1924819016456605,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 587,
+      "epsilon": 0.05,
+      "train_reward": 0.9905999812483788,
+      "td_loss": 1.2226018118858337,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 588,
+      "epsilon": 0.05,
+      "train_reward": 1.1494849771261215,
+      "td_loss": 1.2225358176231385,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 589,
+      "epsilon": 0.05,
+      "train_reward": 0.9372599804378114,
+      "td_loss": 1.2043631482124328,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 590,
+      "epsilon": 0.05,
+      "train_reward": 1.1057549761445262,
+      "td_loss": 1.1979476952552794,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 591,
+      "epsilon": 0.05,
+      "train_reward": 0.9310149724141229,
+      "td_loss": 1.2106746602058411,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 592,
+      "epsilon": 0.05,
+      "train_reward": 0.9642999744019471,
+      "td_loss": 1.192182834148407,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 593,
+      "epsilon": 0.05,
+      "train_reward": 1.0095249729906208,
+      "td_loss": 1.1928152561187744,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 594,
+      "epsilon": 0.05,
+      "train_reward": 0.9816199815273285,
+      "td_loss": 1.1967906212806703,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 595,
+      "epsilon": 0.05,
+      "train_reward": 0.9811349775572308,
+      "td_loss": 1.2071171164512635,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 596,
+      "epsilon": 0.05,
+      "train_reward": 0.9990599814476445,
+      "td_loss": 1.203590006828308,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 597,
+      "epsilon": 0.05,
+      "train_reward": 1.0854799818992615,
+      "td_loss": 1.2450335240364074,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 598,
+      "epsilon": 0.05,
+      "train_reward": 1.1179199850559234,
+      "td_loss": 1.1899770712852478,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 599,
+      "epsilon": 0.05,
+      "train_reward": 1.0444599810242652,
+      "td_loss": 1.188934690952301,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 600,
+      "epsilon": 0.05,
+      "train_reward": 0.896364981457591,
+      "td_loss": 1.1987761092185973,
+      "kl_loss": 0.0,
+      "eval": {
+        "mean_reward": 1.0607884811587864,
+        "kills": 138.4,
+        "deaths": 59.0,
+        "kd_ratio": 2.3457627118644067
+      }
+    },
+    {
+      "episode": 601,
+      "epsilon": 0.05,
+      "train_reward": 0.9943949810415507,
+      "td_loss": 1.2098874020576478,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 602,
+      "epsilon": 0.05,
+      "train_reward": 1.066359972229693,
+      "td_loss": 1.1871600604057313,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 603,
+      "epsilon": 0.05,
+      "train_reward": 0.9925949727615807,
+      "td_loss": 1.2187033987045288,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 604,
+      "epsilon": 0.05,
+      "train_reward": 1.013814978194423,
+      "td_loss": 1.1926486682891846,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 605,
+      "epsilon": 0.05,
+      "train_reward": 0.9941699795937166,
+      "td_loss": 1.1843167006969453,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 606,
+      "epsilon": 0.05,
+      "train_reward": 0.9499349800904747,
+      "td_loss": 1.216088936328888,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 607,
+      "epsilon": 0.05,
+      "train_reward": 1.0470249811559915,
+      "td_loss": 1.1836528754234314,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 608,
+      "epsilon": 0.05,
+      "train_reward": 1.100614977478981,
+      "td_loss": 1.2133574509620666,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 609,
+      "epsilon": 0.05,
+      "train_reward": 1.089919970629271,
+      "td_loss": 1.1974110984802246,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 610,
+      "epsilon": 0.05,
+      "train_reward": 1.0083699734718539,
+      "td_loss": 1.2204407858848572,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 611,
+      "epsilon": 0.05,
+      "train_reward": 1.0188899790379218,
+      "td_loss": 1.1674961566925048,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 612,
+      "epsilon": 0.05,
+      "train_reward": 1.0852899863244965,
+      "td_loss": 1.186580194234848,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 613,
+      "epsilon": 0.05,
+      "train_reward": 1.0532249723689164,
+      "td_loss": 1.2078322529792787,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 614,
+      "epsilon": 0.05,
+      "train_reward": 1.0322349812940228,
+      "td_loss": 1.227688410282135,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 615,
+      "epsilon": 0.05,
+      "train_reward": 1.004839978175005,
+      "td_loss": 1.2213223695755004,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 616,
+      "epsilon": 0.05,
+      "train_reward": 0.9974699763313402,
+      "td_loss": 1.2008296239376068,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 617,
+      "epsilon": 0.05,
+      "train_reward": 1.0389349746261722,
+      "td_loss": 1.2165244960784911,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 618,
+      "epsilon": 0.05,
+      "train_reward": 1.0004899821535218,
+      "td_loss": 1.2018331789970398,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 619,
+      "epsilon": 0.05,
+      "train_reward": 1.0188449756160844,
+      "td_loss": 1.1966323161125183,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 620,
+      "epsilon": 0.05,
+      "train_reward": 1.0524099776148796,
+      "td_loss": 1.2005314302444459,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 621,
+      "epsilon": 0.05,
+      "train_reward": 1.0074549753963948,
+      "td_loss": 1.2361187100410462,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 622,
+      "epsilon": 0.05,
+      "train_reward": 0.9561999790370465,
+      "td_loss": 1.213950424194336,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 623,
+      "epsilon": 0.05,
+      "train_reward": 1.0323099742189514,
+      "td_loss": 1.2289206242561341,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 624,
+      "epsilon": 0.05,
+      "train_reward": 1.029534977376461,
+      "td_loss": 1.1951843571662903,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 625,
+      "epsilon": 0.05,
+      "train_reward": 1.05849497843883,
+      "td_loss": 1.2135585260391235,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 626,
+      "epsilon": 0.05,
+      "train_reward": 1.0361099860072136,
+      "td_loss": 1.171153838634491,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 627,
+      "epsilon": 0.05,
+      "train_reward": 1.019344983503688,
+      "td_loss": 1.1785365962982177,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 628,
+      "epsilon": 0.05,
+      "train_reward": 0.9960749776288867,
+      "td_loss": 1.197953429222107,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 629,
+      "epsilon": 0.05,
+      "train_reward": 0.8895399830269162,
+      "td_loss": 1.2168113422393798,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 630,
+      "epsilon": 0.05,
+      "train_reward": 1.0164849832851905,
+      "td_loss": 1.1862134838104248,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 631,
+      "epsilon": 0.05,
+      "train_reward": 0.9169349812995642,
+      "td_loss": 1.1985224270820618,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 632,
+      "epsilon": 0.05,
+      "train_reward": 1.034949977993965,
+      "td_loss": 1.2036049842834473,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 633,
+      "epsilon": 0.05,
+      "train_reward": 1.0809499811055139,
+      "td_loss": 1.2110053944587706,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 634,
+      "epsilon": 0.05,
+      "train_reward": 0.9416749727935531,
+      "td_loss": 1.1836913180351258,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 635,
+      "epsilon": 0.05,
+      "train_reward": 1.0274999848008155,
+      "td_loss": 1.2161487412452698,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 636,
+      "epsilon": 0.05,
+      "train_reward": 1.002099984458182,
+      "td_loss": 1.217932710647583,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 637,
+      "epsilon": 0.05,
+      "train_reward": 1.014449978491757,
+      "td_loss": 1.2066225862503053,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 638,
+      "epsilon": 0.05,
+      "train_reward": 0.9309449735283851,
+      "td_loss": 1.203439793586731,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 639,
+      "epsilon": 0.05,
+      "train_reward": 1.0474999791593291,
+      "td_loss": 1.1768849873542786,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 640,
+      "epsilon": 0.05,
+      "train_reward": 0.9423199823265895,
+      "td_loss": 1.2110584855079651,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 641,
+      "epsilon": 0.05,
+      "train_reward": 0.9680049772933126,
+      "td_loss": 1.2095014214515687,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 642,
+      "epsilon": 0.05,
+      "train_reward": 0.9609299782768358,
+      "td_loss": 1.2119814467430114,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 643,
+      "epsilon": 0.05,
+      "train_reward": 0.987839976802934,
+      "td_loss": 1.201481924057007,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 644,
+      "epsilon": 0.05,
+      "train_reward": 0.9815599807084072,
+      "td_loss": 1.1647357082366943,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 645,
+      "epsilon": 0.05,
+      "train_reward": 1.0079849823447875,
+      "td_loss": 1.2020737290382386,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 646,
+      "epsilon": 0.05,
+      "train_reward": 1.0760599794762675,
+      "td_loss": 1.2160755622386932,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 647,
+      "epsilon": 0.05,
+      "train_reward": 0.9937849791557528,
+      "td_loss": 1.174700974225998,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 648,
+      "epsilon": 0.05,
+      "train_reward": 1.0525299767719116,
+      "td_loss": 1.2341875648498535,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 649,
+      "epsilon": 0.05,
+      "train_reward": 0.9765349774062634,
+      "td_loss": 1.2012426090240478,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 650,
+      "epsilon": 0.05,
+      "train_reward": 1.0680999902193435,
+      "td_loss": 1.1879385018348694,
+      "kl_loss": 0.0,
+      "eval": {
+        "mean_reward": 1.00877748339565,
+        "kills": 131.6,
+        "deaths": 51.2,
+        "kd_ratio": 2.5703124999999996
+      }
+    },
+    {
+      "episode": 651,
+      "epsilon": 0.05,
+      "train_reward": 0.9559499828726985,
+      "td_loss": 1.2107674598693847,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 652,
+      "epsilon": 0.05,
+      "train_reward": 1.043804975450039,
+      "td_loss": 1.1951796841621398,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 653,
+      "epsilon": 0.05,
+      "train_reward": 1.0950999811291695,
+      "td_loss": 1.1972661626338958,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 654,
+      "epsilon": 0.05,
+      "train_reward": 1.0119199799851049,
+      "td_loss": 1.1931202101707459,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 655,
+      "epsilon": 0.05,
+      "train_reward": 0.9737399782240391,
+      "td_loss": 1.1861293077468873,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 656,
+      "epsilon": 0.05,
+      "train_reward": 1.0141749760718084,
+      "td_loss": 1.1886081087589264,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 657,
+      "epsilon": 0.05,
+      "train_reward": 1.0593199750338682,
+      "td_loss": 1.1949691820144652,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 658,
+      "epsilon": 0.05,
+      "train_reward": 1.0167249774292577,
+      "td_loss": 1.1803179025650024,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 659,
+      "epsilon": 0.05,
+      "train_reward": 0.9844249769789166,
+      "td_loss": 1.2143509984016418,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 660,
+      "epsilon": 0.05,
+      "train_reward": 1.0358899823040701,
+      "td_loss": 1.1991722393035888,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 661,
+      "epsilon": 0.05,
+      "train_reward": 1.0197499709040858,
+      "td_loss": 1.1942914426326752,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 662,
+      "epsilon": 0.05,
+      "train_reward": 1.1028499821864535,
+      "td_loss": 1.203215811252594,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 663,
+      "epsilon": 0.05,
+      "train_reward": 1.0759049738920294,
+      "td_loss": 1.2198775863647462,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 664,
+      "epsilon": 0.05,
+      "train_reward": 1.1065349810244516,
+      "td_loss": 1.203552451133728,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 665,
+      "epsilon": 0.05,
+      "train_reward": 0.9029599794361275,
+      "td_loss": 1.220186321735382,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 666,
+      "epsilon": 0.05,
+      "train_reward": 0.9872649843548424,
+      "td_loss": 1.1923356974124908,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 667,
+      "epsilon": 0.05,
+      "train_reward": 1.0672949700674508,
+      "td_loss": 1.205756447315216,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 668,
+      "epsilon": 0.05,
+      "train_reward": 1.0695399815693962,
+      "td_loss": 1.1975325798988343,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 669,
+      "epsilon": 0.05,
+      "train_reward": 1.022994981514057,
+      "td_loss": 1.1929877710342407,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 670,
+      "epsilon": 0.05,
+      "train_reward": 1.010534983233083,
+      "td_loss": 1.2153489017486572,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 671,
+      "epsilon": 0.05,
+      "train_reward": 1.113449976143893,
+      "td_loss": 1.2169568824768067,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 672,
+      "epsilon": 0.05,
+      "train_reward": 1.022869975566864,
+      "td_loss": 1.1937615203857421,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 673,
+      "epsilon": 0.05,
+      "train_reward": 1.0109849759296048,
+      "td_loss": 1.2059861159324645,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 674,
+      "epsilon": 0.05,
+      "train_reward": 1.1114549823105335,
+      "td_loss": 1.187611572742462,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 675,
+      "epsilon": 0.05,
+      "train_reward": 0.99939497749554,
+      "td_loss": 1.1935830771923066,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 676,
+      "epsilon": 0.05,
+      "train_reward": 1.029959981973516,
+      "td_loss": 1.2011401963233947,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 677,
+      "epsilon": 0.05,
+      "train_reward": 1.0125649755750783,
+      "td_loss": 1.1925959491729736,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 678,
+      "epsilon": 0.05,
+      "train_reward": 0.9666649828804657,
+      "td_loss": 1.202991726398468,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 679,
+      "epsilon": 0.05,
+      "train_reward": 1.0837699724303094,
+      "td_loss": 1.2065510249137879,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 680,
+      "epsilon": 0.05,
+      "train_reward": 1.0064249742031097,
+      "td_loss": 1.1913786935806274,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 681,
+      "epsilon": 0.05,
+      "train_reward": 0.9804299820517189,
+      "td_loss": 1.2113168692588807,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 682,
+      "epsilon": 0.05,
+      "train_reward": 1.0473699771717657,
+      "td_loss": 1.2064545011520387,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 683,
+      "epsilon": 0.05,
+      "train_reward": 1.0237549695139752,
+      "td_loss": 1.1793446946144104,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 684,
+      "epsilon": 0.05,
+      "train_reward": 0.965864975558361,
+      "td_loss": 1.2191272401809692,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 685,
+      "epsilon": 0.05,
+      "train_reward": 1.0025799752981401,
+      "td_loss": 1.2102793121337891,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 686,
+      "epsilon": 0.05,
+      "train_reward": 1.0990049790160266,
+      "td_loss": 1.196299831867218,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 687,
+      "epsilon": 0.05,
+      "train_reward": 1.0095849794149399,
+      "td_loss": 1.1937556052207947,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 688,
+      "epsilon": 0.05,
+      "train_reward": 1.0593949763034471,
+      "td_loss": 1.2012015199661255,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 689,
+      "epsilon": 0.05,
+      "train_reward": 1.0879449872439728,
+      "td_loss": 1.2107594776153565,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 690,
+      "epsilon": 0.05,
+      "train_reward": 1.0827649736404419,
+      "td_loss": 1.2068726468086242,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 691,
+      "epsilon": 0.05,
+      "train_reward": 0.9975099794566631,
+      "td_loss": 1.1961465322971343,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 692,
+      "epsilon": 0.05,
+      "train_reward": 1.030449979773257,
+      "td_loss": 1.1942337155342102,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 693,
+      "epsilon": 0.05,
+      "train_reward": 0.99004497975111,
+      "td_loss": 1.2091965436935426,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 694,
+      "epsilon": 0.05,
+      "train_reward": 1.082549979769392,
+      "td_loss": 1.22137277841568,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 695,
+      "epsilon": 0.05,
+      "train_reward": 1.044419981049141,
+      "td_loss": 1.2061671102046967,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 696,
+      "epsilon": 0.05,
+      "train_reward": 1.0517899848520755,
+      "td_loss": 1.2076724338531495,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 697,
+      "epsilon": 0.05,
+      "train_reward": 1.0304549829871394,
+      "td_loss": 1.1937278032302856,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 698,
+      "epsilon": 0.05,
+      "train_reward": 0.9895949815423228,
+      "td_loss": 1.184865916967392,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 699,
+      "epsilon": 0.05,
+      "train_reward": 0.9843149726616685,
+      "td_loss": 1.1994466185569763,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 700,
+      "epsilon": 0.05,
+      "train_reward": 1.0205049786448945,
+      "td_loss": 1.1790255343914031,
+      "kl_loss": 0.0,
+      "eval": {
+        "mean_reward": 1.007820977520547,
+        "kills": 130.2,
+        "deaths": 51.2,
+        "kd_ratio": 2.5429687499999996
+      }
+    },
+    {
+      "episode": 701,
+      "epsilon": 0.05,
+      "train_reward": 1.030514980852604,
+      "td_loss": 1.1821073698997497,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 702,
+      "epsilon": 0.05,
+      "train_reward": 0.9446449886471965,
+      "td_loss": 1.2080654144287108,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 703,
+      "epsilon": 0.05,
+      "train_reward": 1.0006499867560341,
+      "td_loss": 1.2116233599185944,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 704,
+      "epsilon": 0.05,
+      "train_reward": 1.0666049776738509,
+      "td_loss": 1.20162367105484,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 705,
+      "epsilon": 0.05,
+      "train_reward": 1.0214199814200402,
+      "td_loss": 1.191427186727524,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 706,
+      "epsilon": 0.05,
+      "train_reward": 1.1223949733376504,
+      "td_loss": 1.1981168639659883,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 707,
+      "epsilon": 0.05,
+      "train_reward": 1.0815149758756162,
+      "td_loss": 1.2144111132621764,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 708,
+      "epsilon": 0.05,
+      "train_reward": 0.9357349753379822,
+      "td_loss": 1.2084893441200257,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 709,
+      "epsilon": 0.05,
+      "train_reward": 1.0265799846174195,
+      "td_loss": 1.2014454507827759,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 710,
+      "epsilon": 0.05,
+      "train_reward": 1.038494983719429,
+      "td_loss": 1.2044956755638123,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 711,
+      "epsilon": 0.05,
+      "train_reward": 1.0085249849408866,
+      "td_loss": 1.1982975423336029,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 712,
+      "epsilon": 0.05,
+      "train_reward": 1.0264049902767873,
+      "td_loss": 1.223920967578888,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 713,
+      "epsilon": 0.05,
+      "train_reward": 0.9063949776114896,
+      "td_loss": 1.2017047262191773,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 714,
+      "epsilon": 0.05,
+      "train_reward": 1.0839399840147235,
+      "td_loss": 1.1906612372398377,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 715,
+      "epsilon": 0.05,
+      "train_reward": 0.9744999821041711,
+      "td_loss": 1.195434067249298,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 716,
+      "epsilon": 0.05,
+      "train_reward": 1.07230997428298,
+      "td_loss": 1.1959010171890259,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 717,
+      "epsilon": 0.05,
+      "train_reward": 1.0812249785661698,
+      "td_loss": 1.1814542722702026,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 718,
+      "epsilon": 0.05,
+      "train_reward": 1.014274975869339,
+      "td_loss": 1.20231578707695,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 719,
+      "epsilon": 0.05,
+      "train_reward": 0.964414981645532,
+      "td_loss": 1.1970128798484803,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 720,
+      "epsilon": 0.05,
+      "train_reward": 1.013584978878498,
+      "td_loss": 1.190068278312683,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 721,
+      "epsilon": 0.05,
+      "train_reward": 1.0774749856546988,
+      "td_loss": 1.205771986246109,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 722,
+      "epsilon": 0.05,
+      "train_reward": 1.0277249835641122,
+      "td_loss": 1.1861828470230102,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 723,
+      "epsilon": 0.05,
+      "train_reward": 0.9573399750445969,
+      "td_loss": 1.1847735166549682,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 724,
+      "epsilon": 0.05,
+      "train_reward": 1.0328549754724372,
+      "td_loss": 1.182948558330536,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 725,
+      "epsilon": 0.05,
+      "train_reward": 0.977999974489212,
+      "td_loss": 1.1940376377105713,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 726,
+      "epsilon": 0.05,
+      "train_reward": 1.0429399818181992,
+      "td_loss": 1.2156744158267976,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 727,
+      "epsilon": 0.05,
+      "train_reward": 1.071514980068896,
+      "td_loss": 1.211847994327545,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 728,
+      "epsilon": 0.05,
+      "train_reward": 1.08201498987386,
+      "td_loss": 1.2055192112922668,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 729,
+      "epsilon": 0.05,
+      "train_reward": 1.1584999800578226,
+      "td_loss": 1.2043564915657043,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 730,
+      "epsilon": 0.05,
+      "train_reward": 1.0324049815535545,
+      "td_loss": 1.2091875576972961,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 731,
+      "epsilon": 0.05,
+      "train_reward": 1.0509649723768235,
+      "td_loss": 1.2259594988822937,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 732,
+      "epsilon": 0.05,
+      "train_reward": 1.139519980251789,
+      "td_loss": 1.2115654563903808,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 733,
+      "epsilon": 0.05,
+      "train_reward": 0.9925549784081522,
+      "td_loss": 1.2103208541870116,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 734,
+      "epsilon": 0.05,
+      "train_reward": 0.9170349794602953,
+      "td_loss": 1.195173088312149,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 735,
+      "epsilon": 0.05,
+      "train_reward": 1.0013049810042138,
+      "td_loss": 1.197015986442566,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 736,
+      "epsilon": 0.05,
+      "train_reward": 0.9384699800377712,
+      "td_loss": 1.2239619088172913,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 737,
+      "epsilon": 0.05,
+      "train_reward": 0.944479976594448,
+      "td_loss": 1.196492133140564,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 738,
+      "epsilon": 0.05,
+      "train_reward": 1.1130349788279272,
+      "td_loss": 1.2112624430656433,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 739,
+      "epsilon": 0.05,
+      "train_reward": 1.0079649782180786,
+      "td_loss": 1.210338852405548,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 740,
+      "epsilon": 0.05,
+      "train_reward": 1.0596199898421765,
+      "td_loss": 1.1782030177116394,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 741,
+      "epsilon": 0.05,
+      "train_reward": 1.023374974578619,
+      "td_loss": 1.1980206894874572,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 742,
+      "epsilon": 0.05,
+      "train_reward": 1.0014299723505973,
+      "td_loss": 1.1883965563774108,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 743,
+      "epsilon": 0.05,
+      "train_reward": 1.0468549834191798,
+      "td_loss": 1.2083111166954041,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 744,
+      "epsilon": 0.05,
+      "train_reward": 1.1055699791864027,
+      "td_loss": 1.1892308712005615,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 745,
+      "epsilon": 0.05,
+      "train_reward": 1.1440099798992742,
+      "td_loss": 1.2175184440612794,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 746,
+      "epsilon": 0.05,
+      "train_reward": 0.9365249768749345,
+      "td_loss": 1.213265619277954,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 747,
+      "epsilon": 0.05,
+      "train_reward": 1.0304449793905952,
+      "td_loss": 1.2109408450126649,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 748,
+      "epsilon": 0.05,
+      "train_reward": 0.9894849775941111,
+      "td_loss": 1.2053892374038697,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 749,
+      "epsilon": 0.05,
+      "train_reward": 1.057559981069062,
+      "td_loss": 1.204678909778595,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 750,
+      "epsilon": 0.05,
+      "train_reward": 1.0785749761119952,
+      "td_loss": 1.1980787861347197,
+      "kl_loss": 0.0,
+      "eval": {
+        "mean_reward": 1.0230624817725038,
+        "kills": 132.6,
+        "deaths": 48.6,
+        "kd_ratio": 2.7283950617283947
+      }
+    },
+    {
+      "episode": 751,
+      "epsilon": 0.05,
+      "train_reward": 1.0364899814978707,
+      "td_loss": 1.1859898793697357,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 752,
+      "epsilon": 0.05,
+      "train_reward": 1.0479649777477607,
+      "td_loss": 1.2183070421218871,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 753,
+      "epsilon": 0.05,
+      "train_reward": 0.9522649830987211,
+      "td_loss": 1.2152280402183533,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 754,
+      "epsilon": 0.05,
+      "train_reward": 0.9013849798869341,
+      "td_loss": 1.1866527819633483,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 755,
+      "epsilon": 0.05,
+      "train_reward": 0.914424975917209,
+      "td_loss": 1.2038396191596985,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 756,
+      "epsilon": 0.05,
+      "train_reward": 1.1195949783921242,
+      "td_loss": 1.1930396056175232,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 757,
+      "epsilon": 0.05,
+      "train_reward": 1.1504599750041962,
+      "td_loss": 1.2007348012924195,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 758,
+      "epsilon": 0.05,
+      "train_reward": 0.9464549806923606,
+      "td_loss": 1.208091938495636,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 759,
+      "epsilon": 0.05,
+      "train_reward": 1.0680899800988846,
+      "td_loss": 1.239742670059204,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 760,
+      "epsilon": 0.05,
+      "train_reward": 0.9554249823093415,
+      "td_loss": 1.2278761839866639,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 761,
+      "epsilon": 0.05,
+      "train_reward": 1.0838999800593592,
+      "td_loss": 1.1967607307434083,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 762,
+      "epsilon": 0.05,
+      "train_reward": 0.9935599806264509,
+      "td_loss": 1.2067478942871093,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 763,
+      "epsilon": 0.05,
+      "train_reward": 1.0293449749262071,
+      "td_loss": 1.2141205859184265,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 764,
+      "epsilon": 0.05,
+      "train_reward": 1.0044999742507934,
+      "td_loss": 1.2120724093914033,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 765,
+      "epsilon": 0.05,
+      "train_reward": 0.953084974733647,
+      "td_loss": 1.2274256610870362,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 766,
+      "epsilon": 0.05,
+      "train_reward": 1.0111599726323037,
+      "td_loss": 1.2024765515327454,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 767,
+      "epsilon": 0.05,
+      "train_reward": 1.0614649856090546,
+      "td_loss": 1.2035329604148866,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 768,
+      "epsilon": 0.05,
+      "train_reward": 1.036474977027392,
+      "td_loss": 1.2172403931617737,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 769,
+      "epsilon": 0.05,
+      "train_reward": 1.0577749817923177,
+      "td_loss": 1.2102748847007752,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 770,
+      "epsilon": 0.05,
+      "train_reward": 1.0994499759562313,
+      "td_loss": 1.2253644013404845,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 771,
+      "epsilon": 0.05,
+      "train_reward": 0.9344349801319186,
+      "td_loss": 1.2016399359703065,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 772,
+      "epsilon": 0.05,
+      "train_reward": 0.9500549805373885,
+      "td_loss": 1.1845907974243164,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 773,
+      "epsilon": 0.05,
+      "train_reward": 1.1056099823326804,
+      "td_loss": 1.210936231613159,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 774,
+      "epsilon": 0.05,
+      "train_reward": 0.967489984119311,
+      "td_loss": 1.2102434849739074,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 775,
+      "epsilon": 0.05,
+      "train_reward": 0.9790299881971442,
+      "td_loss": 1.2066509008407593,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 776,
+      "epsilon": 0.05,
+      "train_reward": 1.0329649768094533,
+      "td_loss": 1.2227361702919006,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 777,
+      "epsilon": 0.05,
+      "train_reward": 1.1309899802063592,
+      "td_loss": 1.206497688293457,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 778,
+      "epsilon": 0.05,
+      "train_reward": 1.0787899846257643,
+      "td_loss": 1.1939044213294983,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 779,
+      "epsilon": 0.05,
+      "train_reward": 0.9488949823589065,
+      "td_loss": 1.224762535095215,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 780,
+      "epsilon": 0.05,
+      "train_reward": 1.1294049799442292,
+      "td_loss": 1.2362719178199768,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 781,
+      "epsilon": 0.05,
+      "train_reward": 0.9284799786761869,
+      "td_loss": 1.2054296040534973,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 782,
+      "epsilon": 0.05,
+      "train_reward": 1.088484977951739,
+      "td_loss": 1.233737087249756,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 783,
+      "epsilon": 0.05,
+      "train_reward": 1.0822399780456908,
+      "td_loss": 1.2234466075897217,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 784,
+      "epsilon": 0.05,
+      "train_reward": 0.9616149879759177,
+      "td_loss": 1.2060350751876832,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 785,
+      "epsilon": 0.05,
+      "train_reward": 1.0261399838328362,
+      "td_loss": 1.2109864377975463,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 786,
+      "epsilon": 0.05,
+      "train_reward": 0.9883999699354171,
+      "td_loss": 1.2051317119598388,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 787,
+      "epsilon": 0.05,
+      "train_reward": 1.0399399809911847,
+      "td_loss": 1.2085157251358032,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 788,
+      "epsilon": 0.05,
+      "train_reward": 0.9668499786930624,
+      "td_loss": 1.203250492811203,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 789,
+      "epsilon": 0.05,
+      "train_reward": 1.0307249844819308,
+      "td_loss": 1.2178324246406556,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 790,
+      "epsilon": 0.05,
+      "train_reward": 1.013194974064827,
+      "td_loss": 1.2086375308036805,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 791,
+      "epsilon": 0.05,
+      "train_reward": 1.116999986022711,
+      "td_loss": 1.221917381286621,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 792,
+      "epsilon": 0.05,
+      "train_reward": 1.0799199815711473,
+      "td_loss": 1.2130594074726104,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 793,
+      "epsilon": 0.05,
+      "train_reward": 1.066979978318559,
+      "td_loss": 1.2107147574424744,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 794,
+      "epsilon": 0.05,
+      "train_reward": 1.0548699785326607,
+      "td_loss": 1.209669406414032,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 795,
+      "epsilon": 0.05,
+      "train_reward": 1.0190149803459645,
+      "td_loss": 1.2055486249923706,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 796,
+      "epsilon": 0.05,
+      "train_reward": 0.978144979623612,
+      "td_loss": 1.2271430170536042,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 797,
+      "epsilon": 0.05,
+      "train_reward": 0.9937849747901782,
+      "td_loss": 1.2001102304458617,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 798,
+      "epsilon": 0.05,
+      "train_reward": 1.0889649770932737,
+      "td_loss": 1.2215893006324767,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 799,
+      "epsilon": 0.05,
+      "train_reward": 1.01346498333849,
+      "td_loss": 1.2104351866245269,
+      "kl_loss": 0.0
+    },
+    {
+      "episode": 800,
+      "epsilon": 0.05,
+      "train_reward": 1.0712949737906456,
+      "td_loss": 1.1974911189079285,
+      "kl_loss": 0.0,
+      "eval": {
+        "mean_reward": 1.0338173106707014,
+        "kills": 205.93333333333334,
+        "deaths": 89.33333333333333,
+        "kd_ratio": 2.305223880597015
+      }
+    }
+  ]
+}
