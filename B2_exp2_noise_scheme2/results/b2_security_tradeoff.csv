@@ -1,0 +1,5 @@
+profile,role,d,C_units,p,p_bits,rns_limbs,q_key_bits,q_data_bits,seal_tc128_limit,seal_tc128_ok,ternary_beta,ternary_he_std_bkz_bits,ternary_rough_core_svp_bits,ternary_pq_core_svp_bits,cbd2_rough_core_svp_bits,dominant_attack
+Config_A_Main,Mainline (SEAL tc128),8192,64,114689,16.81,43+43+43+43+44,216,172,218,PASS,329,129.47,96.07,87.19,96.36,uSVP
+Config_A_StrictCoreSVP,Ref (d=8192 rough>=128b),8192,64,114689,16.81,44+44+44+44,176,132,218,PASS,443,162.75,129.36,117.4,129.65,uSVP
+Config_B_HeavyFallback,Hotspot & Strict Fallback,16384,128,163841,17.32,42+42+42+42+42+45,255,210,438,PASS,689,235.58,201.19,182.59,201.48,uSVP
+Baseline_NoLocalNorm_D64,Ablation (No Softmax Norm),8192,64,4423681,22.08,43+43+43+43+44,216,172,218,PASS,329,129.47,96.07,87.19,96.36,uSVP

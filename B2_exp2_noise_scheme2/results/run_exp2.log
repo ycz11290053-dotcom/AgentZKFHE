@@ -1,0 +1,168 @@
+================================================================================
+[B2] AgentZKFHE 1.1 Dialogue 2 Full Reproduction Run
+Time : 2026-12-10 22:00:41 UTC
+Host : PX | CPU: 
+Dir  : /home/ycz/project/AgentZKFHE/formal_exp/B2_exp2_noise_scheme2
+================================================================================
+
+[Step 1/3] Running Script 1: Theoretical Noise Screening & Core-SVP Security...
+============================================================================================
+PART A: Core-SVP Estimator Calibration vs. BioZKFHE E3_security_bits.csv (malb/lattice-estimator)
+============================================================================================
+Model           n     d  q_key    Bio_E3      Ours     Diff  Attack   beta
+FaceNet         1  8192    110    243.66    245.86    +2.20    uSVP    842
+FaceNet         2  8192    150    161.18    162.06    +0.88    uSVP    555
+FaceNet         3  8192    170    135.49    136.07    +0.58    uSVP    466
+MobileFaceNet   1  8192    120    217.54    219.00    +1.46    uSVP    750
+MobileFaceNet   2  8192    160    147.46    148.04    +0.58    uSVP    507
+--> Max absolute discrepancy vs. BioZKFHE lattice-estimator: 2.20 bits
+
+============================================================================================================
+PART B: AgentZKFHE Parameter Security Tradeoff (SEAL tc128 / HE-Standard BKZ & Rough Core-SVP)
+============================================================================================================
+Profile                       d         p  q_key/q_data  SEAL128  HE-Std(Tern)  Rough(Tern)  Rough(CBD2)  beta
+Config_A_Main              8192    114689       216/172     PASS        129.47        96.07        96.36   329
+Config_A_StrictCoreSVP     8192    114689       176/132     PASS        162.75       129.36       129.65   443
+Config_B_HeavyFallback    16384    163841       255/210     PASS        235.58       201.19       201.48   689
+Baseline_NoLocalNorm_D64   8192   4423681       216/172     PASS        129.47        96.07        96.36   329
+
+======================================================================================================================
+PART C: Theoretical BGV Noise Screening (L=128, U_max=192, H_k=8, w_k=8, smudge=40b, (3,5) Delta=24 worst [3, 4, 5] -> Lambda=[240, -360, 144])
+======================================================================================================================
+Profile                   Track    Route           q_data   B_inner(H/W)    Req_Tot(H/W)     Margin(H/W)  Screen(H/W)
+Config_A_Main             Regular  Route2_Premul      172      86.7/97.5     128.4/140.0     +43.5/+32.0    PASS/PASS
+Config_A_Main             Regular  Route1_Delta24     172      86.7/97.5     141.1/152.6     +30.9/+19.4    PASS/PASS
+Config_A_Main             Hotspot  Route2_Premul      172    105.2/113.8     147.0/156.3     +25.0/+15.7    PASS/PASS
+Config_A_Main             Hotspot  Route1_Delta24     172    105.2/113.8     159.6/168.9      +12.4/+3.1    PASS/PASS
+Config_B_HeavyFallback    Regular  Route2_Premul      210     90.4/101.8     132.2/144.4     +77.8/+65.6    PASS/PASS
+Config_B_HeavyFallback    Hotspot  Route2_Premul      210    109.4/118.1     151.2/160.7     +58.8/+49.3    PASS/PASS
+Config_B_HeavyFallback    Hotspot  Route1_Delta24     210    109.4/118.1     163.8/173.3     +46.2/+36.7    PASS/PASS
+Baseline_NoLocalNorm_D64  Regular  Route2_Premul      172    102.5/113.3     144.3/155.8     +27.7/+16.2    PASS/PASS
+Baseline_NoLocalNorm_D64  Regular  Route1_Delta24     172    102.5/113.3     156.9/168.4      +15.1/+3.6    PASS/PASS
+Baseline_NoLocalNorm_D64  Hotspot  Route2_Premul      172    126.2/134.8     168.0/177.4       +4.0/-5.4    PASS/FAIL
+Baseline_NoLocalNorm_D64  Hotspot  Route1_Delta24     172    126.2/134.8     180.7/190.0      -8.7/-18.0    FAIL/FAIL
+
+[Done] Saved CSVs and JSON to: results
+
+[Step 2/3] Building Script 2: SEAL 4.1.2 Noise & Scheme 2 C++ Benchmark...
+-- Microsoft SEAL -> Version 4.1.2 detected
+-- Microsoft SEAL -> Targets available: SEAL::seal
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/ycz/project/AgentZKFHE/formal_exp/B2_exp2_noise_scheme2/build
+[ 50%] Building CXX object CMakeFiles/bench_noise_scheme2.dir/bench_noise_scheme2.cpp.o
+[100%] Linking CXX executable bench_noise_scheme2
+[100%] Built target bench_noise_scheme2
+
+[Step 3/3] Running Script 2: Full SEAL Stress, U-Curve, Folding & Anti-Poisoning...
+================================================================================
+AgentZKFHE 1.1 — Dialogue 2 (B2): SEAL 4.1.2 Noise & Scheme 2 Formal Benchmark
+================================================================================
+[Loaded] Routing_L2 from ../B1_exp1_marl/traces/trace_routing_N64_T30.json (best_t=3, max|y_rem|=16740, N=64, L=128, M=8)
+[Loaded] Battle_L1 from ../B1_exp1_marl/traces/trace_battle_N64_T30.json (best_t=16, max|y_rem|=31488, N=64, L=128, M=8)
+[Built]  Synthetic_Worst_w8H8 (High-Entropy Full-Amp: N=64, deg=64, w_k=8, H_k=8, |v|=128, Q_w=256 -> max|y_rem|=32768)
+
+--- Exp 2.1 Summary: SEAL 4.1.2 Noise Stress (U=192 Highlight) ---
+Workload             Profile                  Track   Route                 ctS   InB   TotB   MrgB   MaxErr  Status
+Routing_L2           Config_A_Main            Regular Route2_Premul         107    87    129     42        0  PASS
+Routing_L2           Config_A_Main            Regular Route1_Delta24        107    87    142     29        0  PASS
+Routing_L2           Config_A_Main            Regular Baseline_NaiveModQ    107    87    171      0    57180  EXPLODED
+Routing_L2           Config_A_Main            Hotspot Route2_Premul          85   109    151     20        0  PASS
+Routing_L2           Config_A_Main            Hotspot Route1_Delta24         85   109    164      7        0  PASS
+Routing_L2           Config_B_HeavyFallback   Regular Route2_Premul         143    89    130     79        0  PASS
+Routing_L2           Config_B_HeavyFallback   Regular Route1_Delta24        143    89    143     66        0  PASS
+Routing_L2           Config_B_HeavyFallback   Hotspot Route2_Premul         120   112    153     56        0  PASS
+Routing_L2           Config_B_HeavyFallback   Hotspot Route1_Delta24        120   112    166     43        0  PASS
+Routing_L2           Config_B_HeavyFallback   Hotspot Baseline_NaiveModQ    120   112    209      0    89635  EXPLODED
+Routing_L2           Baseline_NoLocalNorm_D64 Regular Route2_Premul          97   102    143     28        0  PASS
+Routing_L2           Baseline_NoLocalNorm_D64 Regular Route1_Delta24         97   102    156     15        0  PASS
+Routing_L2           Baseline_NoLocalNorm_D64 Hotspot Route2_Premul          67   132    171      0  2189684  OVERFLOW
+Routing_L2           Baseline_NoLocalNorm_D64 Hotspot Route1_Delta24         67   132    171      0  2197686  OVERFLOW
+Battle_L1            Config_A_Main            Regular Route2_Premul         106    87    129     42        0  PASS
+Battle_L1            Config_A_Main            Regular Route1_Delta24        106    87    142     29        0  PASS
+Battle_L1            Config_A_Main            Regular Baseline_NaiveModQ    106    87    171      0    56090  EXPLODED
+Battle_L1            Config_A_Main            Hotspot Route2_Premul          86   107    149     22        0  PASS
+Battle_L1            Config_A_Main            Hotspot Route1_Delta24         86   107    162      9        0  PASS
+Battle_L1            Config_B_HeavyFallback   Regular Route2_Premul         143    91    132     77        0  PASS
+Battle_L1            Config_B_HeavyFallback   Regular Route1_Delta24        143    91    145     64        0  PASS
+Battle_L1            Config_B_HeavyFallback   Hotspot Route2_Premul         117   117    158     51        0  PASS
+Battle_L1            Config_B_HeavyFallback   Hotspot Route1_Delta24        117   117    171     38        0  PASS
+Battle_L1            Config_B_HeavyFallback   Hotspot Baseline_NaiveModQ    117   117    209      0    86647  EXPLODED
+Battle_L1            Baseline_NoLocalNorm_D64 Regular Route2_Premul          96   103    144     27        0  PASS
+Battle_L1            Baseline_NoLocalNorm_D64 Regular Route1_Delta24         96   103    157     14        0  PASS
+Battle_L1            Baseline_NoLocalNorm_D64 Hotspot Route2_Premul          69   130    171      0        0  PASS
+Battle_L1            Baseline_NoLocalNorm_D64 Hotspot Route1_Delta24         69   130    171      0  2209455  OVERFLOW
+Synthetic_Worst_w8H8 Config_A_Main            Regular Route2_Premul         108    87    129     42        0  PASS
+Synthetic_Worst_w8H8 Config_A_Main            Regular Route1_Delta24        108    87    142     29        0  PASS
+Synthetic_Worst_w8H8 Config_A_Main            Regular Baseline_NaiveModQ    108    87    171      0    82052  EXPLODED
+Synthetic_Worst_w8H8 Config_A_Main            Hotspot Route2_Premul          90   105    147     24        0  PASS
+Synthetic_Worst_w8H8 Config_A_Main            Hotspot Route1_Delta24         90   105    160     11        0  PASS
+Synthetic_Worst_w8H8 Config_B_HeavyFallback   Regular Route2_Premul         139    95    136     73        0  PASS
+Synthetic_Worst_w8H8 Config_B_HeavyFallback   Regular Route1_Delta24        139    95    149     60        0  PASS
+Synthetic_Worst_w8H8 Config_B_HeavyFallback   Hotspot Route2_Premul         122   112    153     56        0  PASS
+Synthetic_Worst_w8H8 Config_B_HeavyFallback   Hotspot Route1_Delta24        122   112    166     43        0  PASS
+Synthetic_Worst_w8H8 Config_B_HeavyFallback   Hotspot Baseline_NaiveModQ    122   112    209      0    91320  EXPLODED
+Synthetic_Worst_w8H8 Baseline_NoLocalNorm_D64 Regular Route2_Premul          98   102    143     28        0  PASS
+Synthetic_Worst_w8H8 Baseline_NoLocalNorm_D64 Regular Route1_Delta24         98   102    156     15        0  PASS
+Synthetic_Worst_w8H8 Baseline_NoLocalNorm_D64 Hotspot Route2_Premul          70   130    171      0        0  PASS
+Synthetic_Worst_w8H8 Baseline_NoLocalNorm_D64 Hotspot Route1_Delta24         70   130    171      0  2183820  OVERFLOW
+--> Isolation sanity check across ALL PASS rows: max(off_slot_leak) = 0
+
+--- Exp 2.2 Summary: DeltaW Noise Curve (Battle_L1 & Synthetic_Worst) ---
+Workload             Profile                Track       u W0_bdg ctS_bdg   InB  R2_mrg  R1_mrgR1_err
+Battle_L1            Config_A_Main          Regular     0    147     111    82      47      34      0
+Battle_L1            Config_A_Main          Regular    64    141     108    85      44      31      0
+Battle_L1            Config_A_Main          Regular   128    140     107    86      43      30      0
+Battle_L1            Config_A_Main          Regular   192    140     107    87      42      29      0
+Battle_L1            Config_A_Main          Hotspot     0    147      93   101      28      15      0
+Battle_L1            Config_A_Main          Hotspot    64    141      87   107      22       9      0
+Battle_L1            Config_A_Main          Hotspot   128    140      86   108      21       8      0
+Battle_L1            Config_A_Main          Hotspot   192    140      85   108      21       8      0
+Synthetic_Worst_w8H8 Config_A_Main          Regular     0    146     110    85      44      31      0
+Synthetic_Worst_w8H8 Config_A_Main          Regular    64    141     106    88      41      28      0
+Synthetic_Worst_w8H8 Config_A_Main          Regular   128    140     105    89      40      27      0
+Synthetic_Worst_w8H8 Config_A_Main          Regular   192    140     105    90      39      26      0
+Synthetic_Worst_w8H8 Config_A_Main          Hotspot     0    146      93   101      28      15      0
+Synthetic_Worst_w8H8 Config_A_Main          Hotspot    64    141      87   107      22       9      0
+Synthetic_Worst_w8H8 Config_A_Main          Hotspot   128    140      86   108      21       8      0
+Synthetic_Worst_w8H8 Config_A_Main          Hotspot   192    139      86   109      20       7      0
+Synthetic_Worst_w8H8 Config_B_HeavyFallback Hotspot     0    184     131   103      65      52      0
+Synthetic_Worst_w8H8 Config_B_HeavyFallback Hotspot    64    179     125   109      59      46      0
+Synthetic_Worst_w8H8 Config_B_HeavyFallback Hotspot   128    178     124   110      58      45      0
+Synthetic_Worst_w8H8 Config_B_HeavyFallback Hotspot   192    177     123   111      57      44      0
+
+--- Exp 2.3 Summary: Scheme 2 Folding & Isolation Latency ---
+Profile                 w_k  Fold1(ms)  Fold5(ms)  Iso+Sm(ms)    R2_dec    R1_dec   R2_DL(KB)  R1_DL(KB)
+Config_A_Main             1      0.125      0.624       0.880     0.656     0.967       516.0       860.0
+Config_A_Main             2      0.324      1.622       0.874     0.670     0.989       516.0       860.0
+Config_A_Main             4      0.725      3.627       0.876     0.670     0.986       516.0       860.0
+Config_A_Main             8      1.527      7.635       0.877     0.669     0.986       516.0       860.0
+Config_B_HeavyFallback    1      0.318      1.591       2.234     1.725     2.493      1260.0      2100.0
+Config_B_HeavyFallback    2      0.836      4.178       2.210     1.698     2.447      1260.0      2100.0
+Config_B_HeavyFallback    4      1.882      9.408       2.229     1.718     2.437      1260.0      2100.0
+Config_B_HeavyFallback    8      3.971     19.855       2.221     1.684     2.441      1260.0      2100.0
+
+--- Exp 2.4 Summary: Route 1 (3,5) Delta=24 Anti-Poisoning (100 trials/mode) ---
+Scenario                  Bad    Detect%    Culprit     Recov%  PoisonAcc%
+Honest_0Bad_Control         0        0.0          0      100.0          0.0
+1Bad_SingleLimbPerturb      1      100.0        100      100.0          0.0
+1Bad_FullPolyInject         1      100.0        100      100.0          0.0
+1Bad_SlotTargetedShift      1      100.0        100      100.0          0.0
+2Bad_BoundaryLimit          2      100.0          0        0.0          0.0
+
+[Done] All B2 SEAL CSVs + b2_seal_full.json written to: "results"
+
+================================================================================
+[B2 Completed] Result files under /home/ycz/project/AgentZKFHE/formal_exp/B2_exp2_noise_scheme2/results:
+总计 104K
+-rw-rw-r-- 1 ycz ycz  404 12月 11 06:00 b2_bio_calibration.csv
+-rw-rw-r-- 1 ycz ycz  520 12月 11 06:01 b2_poison_test.csv
+-rw-rw-r-- 1 ycz ycz 1.3K 12月 11 06:01 b2_scheme2_folding_bench.csv
+-rw-rw-r-- 1 ycz ycz  37K 12月 11 06:01 b2_seal_full.json
+-rw-rw-r-- 1 ycz ycz 7.2K 12月 11 06:01 b2_seal_noise_stress.csv
+-rw-rw-r-- 1 ycz ycz  773 12月 11 06:00 b2_security_tradeoff.csv
+-rw-rw-r-- 1 ycz ycz 2.3K 12月 11 06:00 b2_theory_noise_screen.csv
+-rw-rw-r-- 1 ycz ycz  13K 12月 11 06:00 b2_theory_summary.json
+-rw-rw-r-- 1 ycz ycz 3.2K 12月 11 06:01 b2_u_accum_curve.csv
+-rw-rw-r-- 1 ycz ycz  14K 12月 11 06:01 run_exp2.log
+================================================================================

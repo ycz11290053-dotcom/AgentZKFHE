@@ -1,0 +1,6 @@
+profile,scenario,n_bad,trials,anomaly_detected,culprit_identified,consensus_recovered,poison_accepted,detection_rate_pct,recovery_rate_pct,poison_accept_rate_pct
+Config_A_Main,Honest_0Bad_Control,0,100,0,0,100,0,0.00,100.00,0.00
+Config_A_Main,1Bad_SingleLimbPerturb,1,100,100,100,100,0,100.00,100.00,0.00
+Config_A_Main,1Bad_FullPolyInject,1,100,100,100,100,0,100.00,100.00,0.00
+Config_A_Main,1Bad_SlotTargetedShift,1,100,100,100,100,0,100.00,100.00,0.00
+Config_A_Main,2Bad_BoundaryLimit,2,100,100,0,0,0,100.00,0.00,0.00

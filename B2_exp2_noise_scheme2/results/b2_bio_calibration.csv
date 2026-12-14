@@ -1,0 +1,6 @@
+model,n_bind,d,q_key_bits,bio_lattice_estimator_bits,our_rough_core_svp_bits,abs_diff_bits,signed_diff_bits,dominant_attack,beta
+FaceNet,1,8192,110,243.66,245.86,2.2,2.2,uSVP,842
+FaceNet,2,8192,150,161.18,162.06,0.88,0.88,uSVP,555
+FaceNet,3,8192,170,135.49,136.07,0.58,0.58,uSVP,466
+MobileFaceNet,1,8192,120,217.54,219.0,1.46,1.46,uSVP,750
+MobileFaceNet,2,8192,160,147.46,148.04,0.58,0.58,uSVP,507

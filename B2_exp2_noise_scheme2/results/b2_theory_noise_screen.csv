@@ -1,0 +1,12 @@
+profile,d,C_units,p,p_bits,q_key_bits,q_data_bits,track,route,U_max,H_k,w_k,smudge_sec_bits,b_fresh_bits,b_W_heur_bits,b_W_worst_bits,b_X_heur_bits,b_X_worst_bits,b_S_heur_bits,b_S_worst_bits,b_inner_heur_bits,b_inner_worst_bits,b_total_heur_bits,b_total_worst_bits,margin_heur_bits,margin_worst_bits,screen_heur_pass,screen_worst_pass
+Config_A_Main,8192,64,114689,16.81,216,172,Regular,Route2_Premul,192,8,8,40,27.57,31.57,35.57,30.57,33.57,63.64,72.14,86.66,97.45,128.45,140.03,43.55,31.97,PASS,PASS
+Config_A_Main,8192,64,114689,16.81,216,172,Regular,Route1_Delta24,192,8,8,40,27.57,31.57,35.57,30.57,33.57,63.64,72.14,86.66,97.45,141.07,152.57,30.93,19.43,PASS,PASS
+Config_A_Main,8192,64,114689,16.81,216,172,Hotspot,Route2_Premul,192,8,8,40,27.57,31.57,35.57,49.09,49.88,82.16,88.45,105.17,113.76,146.96,156.34,25.04,15.66,PASS,PASS
+Config_A_Main,8192,64,114689,16.81,216,172,Hotspot,Route1_Delta24,192,8,8,40,27.57,31.57,35.57,49.09,49.88,82.16,88.45,105.17,113.76,159.59,168.88,12.41,3.12,PASS,PASS
+Config_B_HeavyFallback,16384,128,163841,17.32,255,210,Regular,Route2_Premul,192,8,8,40,28.58,32.75,36.91,32.08,35.58,66.33,75.49,90.36,101.81,132.15,144.4,77.85,65.6,PASS,PASS
+Config_B_HeavyFallback,16384,128,163841,17.32,255,210,Hotspot,Route2_Premul,192,8,8,40,28.58,32.75,36.91,51.11,51.91,85.36,91.81,109.39,118.14,151.18,160.72,58.82,49.28,PASS,PASS
+Config_B_HeavyFallback,16384,128,163841,17.32,255,210,Hotspot,Route1_Delta24,192,8,8,40,28.58,32.75,36.91,51.11,51.91,85.36,91.81,109.39,118.14,163.81,173.26,46.19,36.74,PASS,PASS
+Baseline_NoLocalNorm_D64,8192,64,4423681,22.08,216,172,Regular,Route2_Premul,192,8,8,40,32.84,36.84,40.84,35.84,38.84,74.18,82.68,102.46,113.26,144.26,155.84,27.74,16.16,PASS,PASS
+Baseline_NoLocalNorm_D64,8192,64,4423681,22.08,216,172,Regular,Route1_Delta24,192,8,8,40,32.84,36.84,40.84,35.84,38.84,74.18,82.68,102.46,113.26,156.88,168.38,15.12,3.62,PASS,PASS
+Baseline_NoLocalNorm_D64,8192,64,4423681,22.08,216,172,Hotspot,Route2_Premul,192,8,8,40,32.84,36.84,40.84,59.62,60.42,97.96,104.26,126.25,134.83,168.04,177.42,3.96,-5.42,PASS,FAIL
+Baseline_NoLocalNorm_D64,8192,64,4423681,22.08,216,172,Hotspot,Route1_Delta24,192,8,8,40,32.84,36.84,40.84,59.62,60.42,97.96,104.26,126.25,134.83,180.67,189.96,-8.67,-17.96,FAIL,FAIL
