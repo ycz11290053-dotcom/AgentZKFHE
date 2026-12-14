@@ -1,0 +1,7 @@
+=== [B5] Cross-Experiment Consistency Audit (B1..B5) ===
+  [PASS] b1_operating_point
+  [PASS] b2_noise_scheme2_and_b4_constants
+  [PASS] b3_b4_b5_cross_alignment
+  [PASS] b4_soundness_and_zero_failure
+  [PASS] b5_contract_gas_and_replay
+=== Master all_passed = True ===

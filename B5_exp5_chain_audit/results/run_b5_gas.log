@@ -1,0 +1,17 @@
+=== [B5] 1/3 Measuring per-function Gas / Calldata / Latency ===
+  Wrote 16 function rows.
+=== [B5] 2/3 Measuring Raw Hash Array vs v1.1 Rolling Input Root ===
+  Wrote 7 ablation rows.
+=== [B5] 3/3 Running full on-chain Static & 30-Step Dynamic scaling ===
+  [Static] as_caida_N64 (B=4, H=16): v1.1=1383195 gas (5.38 KiB), parity=720893 gas (1.07 KiB)
+  [Static] as_caida_N128 (B=6, H=40): v1.1=1975727 gas (8.46 KiB), parity=882221 gas (1.39 KiB)
+  [Static] as_caida_N256 (B=10, H=72): v1.1=3152363 gas (14.12 KiB), parity=1205093 gas (2.03 KiB)
+  [Static] as_caida_N512 (B=12, H=135): v1.1=3765480 gas (18.41 KiB), parity=1366457 gas (2.35 KiB)
+  [Static] as_caida_N1024 (B=20, H=209): v1.1=6123858 gas (30.04 KiB), parity=2011961 gas (3.63 KiB)
+  [Static] as_caida_N2048 (B=36, H=330): v1.1=10825143 gas (52.45 KiB), parity=3302993 gas (6.19 KiB)
+  [Static] as_caida_N4096 (B=69, H=552): v1.1=20509238 gas (97.80 KiB), parity=5965643 gas (11.48 KiB)
+  [Static] as_caida_N8192 (B=134, H=1093): v1.1=39631258 gas (190.37 KiB), parity=11210693 gas (21.89 KiB)
+  [Dynamic] routing_L2_N64_T30 (T=30, B_sum=44, ref=107, tomb=24): v1.1=21930191 gas (79.26 KiB), parity=15494586 gas
+  [Dynamic] battle_L1_N64_T30 (T=30, B_sum=60, ref=63, tomb=8): v1.1=24262332 gas (94.58 KiB), parity=16785246 gas
+  [Dynamic] as733_N1024_T30 (T=30, B_sum=720, ref=54, tomb=83): v1.1=210297855 gas (976.53 KiB), parity=70038954 gas
+=== [B5] Gas benchmark completed in 9.89s ===

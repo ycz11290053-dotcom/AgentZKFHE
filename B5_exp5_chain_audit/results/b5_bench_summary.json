@@ -1,0 +1,21 @@
+{
+  "experiment": "B5_exp5_chain_audit",
+  "toolchain": {
+    "solidity": "0.8.24",
+    "optimizer_runs": 200,
+    "via_ir": true,
+    "hardhat": "2.22.18",
+    "ethers": "6.13.4",
+    "network": "Hardhat local EDR simulated L1"
+  },
+  "committee": {
+    "t": 3,
+    "n_com": 5
+  },
+  "counts": {
+    "function_rows": 16,
+    "ablation_rows": 7,
+    "session_scaling_rows": 11
+  },
+  "elapsed_sec": 9.888
+}

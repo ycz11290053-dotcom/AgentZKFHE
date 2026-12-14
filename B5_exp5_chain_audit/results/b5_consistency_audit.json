@@ -1,0 +1,73 @@
+{
+  "project": "AgentZKFHE 1.1",
+  "scope": "Cross-experiment master audit (B1..B5)",
+  "all_passed": true,
+  "checks": {
+    "b1_operating_point": {
+      "pass": true,
+      "locked_operating_point": {
+        "v_bits": 8,
+        "Q_w": 256,
+        "tau_w": 2,
+        "L": 128,
+        "M": 8
+      },
+      "envs_verified": [
+        "battle",
+        "routing"
+      ],
+      "max_abs_y_rem_observed": 31834,
+      "config_a_half_p_limit": 57344,
+      "no_plaintext_wraparound": true
+    },
+    "b2_noise_scheme2_and_b4_constants": {
+      "pass": true,
+      "seal_stress_total_rows": 54,
+      "seal_stress_rows": 36,
+      "seal_stress_failures": 0,
+      "negative_control_naive_modq_rows": 6,
+      "negative_control_naive_modq_all_fail": true,
+      "negative_control_no_local_norm_rows": 12,
+      "poison_1bad_scenarios": 3,
+      "poison_100pct_detected": true,
+      "b2_vs_b4_scheme2_constants_match": true,
+      "b2_vs_b4_diffs_ms": {
+        "mask_smudge_diff_ms": 0.0,
+        "combine_r2_diff_ms": 0.0,
+        "combine_r1_diff_ms": 0.0
+      },
+      "config_a_seal_tc128_pass": true
+    },
+    "b3_b4_b5_cross_alignment": {
+      "pass": true,
+      "b3_zero_rotations_and_zero_err_static": true,
+      "b3_zero_rotations_zero_neg_dw_zero_err_dynamic": true,
+      "static_datasets_checked": 8,
+      "static_mismatches": [],
+      "dynamic_workloads_checked": 3,
+      "dynamic_mismatches": []
+    },
+    "b4_soundness_and_zero_failure": {
+      "pass": true,
+      "b4_internal_audit_all_passed": true,
+      "soundness_rows_verified": 18,
+      "formula_mismatches": []
+    },
+    "b5_contract_gas_and_replay": {
+      "pass": true,
+      "parity_calldata_164B_68B_exact": true,
+      "rolling_root_constant_1252B_across_m2_to_m128": true,
+      "session_gas_component_sum_mismatches": [],
+      "replay_tests_passed": "17/17",
+      "replay_rejection_rate_pct": 100,
+      "toolchain": {
+        "solidity": "0.8.24",
+        "optimizer_runs": 200,
+        "via_ir": true,
+        "hardhat": "2.22.18",
+        "ethers": "6.13.4",
+        "network": "Hardhat local EDR simulated L1"
+      }
+    }
+  }
+}

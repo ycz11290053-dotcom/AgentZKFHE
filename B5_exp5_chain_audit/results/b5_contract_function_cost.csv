@@ -1,0 +1,17 @@
+function,category,gas_used,calldata_bytes,storage_writes,local_latency_ms,send_latency_ms,receipt_latency_ms,classification,scope
+createSession,BioZKFHE_Parity,159074,164,6,2.032,1.571,0.461,MeasuredReceipt,"bind epoch, ctx, catalogHash, maskRoot, expectedBlocks (164 B parity)"
+submitBlockHeaderOnly:first,BioZKFHE_Parity,80682,164,3,2.089,1.705,0.384,MeasuredReceipt,"accept first block header, reject duplicate, store outHash, update coverage (164 B parity)"
+submitBlockHeaderOnly:second,BioZKFHE_Parity,80694,164,3,2.149,1.757,0.392,MeasuredReceipt,accept second block header and complete coverage (164 B parity)
+submitCommitteeConfirmation:first,BioZKFHE_Parity,80934,68,3,1.397,1.071,0.325,MeasuredReceipt,record first committee confirmation and bind resultDigest (68 B parity)
+submitCommitteeConfirmation:additional,BioZKFHE_Parity,60951,68,2,1.614,1.258,0.356,MeasuredReceipt,record additional committee confirmation (68 B parity)
+submitCommitteeConfirmation:threshold,BioZKFHE_Parity,60951,68,2,1.552,1.189,0.363,MeasuredReceipt,record threshold (3rd) committee confirmation (68 B parity)
+finalizeSession:parity,BioZKFHE_Parity,36267,68,1,1.388,1.085,0.303,MeasuredReceipt,"coverage check, threshold check, resultDigest match, set finalized (68 B parity)"
+anchorBlockSpec,AgentZKFHE_v11_Primary,143089,196,5,1.685,1.317,0.368,MeasuredReceipt,"anchor per-block expected layers, 2-bit modes, rolling input root, mask digest, h_in"
+submitBlockAuditAggregated:H4_noRefresh,AgentZKFHE_v11_Primary,148828,1124,4,6.577,5.886,0.691,MeasuredReceipt,"relay 5-gate audit + 3-of-5 ECDSA verify + lock newWRoot (H=4, 0 refresh)"
+submitBlockAuditAggregated:H8_noRefresh,AgentZKFHE_v11_Primary,150950,1252,4,7.508,6.950,0.557,MeasuredReceipt,"relay 5-gate audit + 3-of-5 ECDSA verify + lock newWRoot (H=8, 0 refresh)"
+submitBlockAuditAggregated:H8_refresh1,AgentZKFHE_v11_Primary,173220,1252,5,4.475,3.980,0.495,MeasuredReceipt,relay 5-gate audit + 3-of-5 ECDSA verify + 1 layer ASM_REFRESH timestamp update
+submitBlockAuditAggregated:H8_refreshAll8,AgentZKFHE_v11_Primary,329056,1252,12,5.860,5.503,0.356,MeasuredReceipt,relay 5-gate audit + 3-of-5 ECDSA verify + all 8 layers ASM_REFRESH timestamp updates
+finalizeSession:aggregated,AgentZKFHE_v11_Primary,56171,68,2,2.254,1.894,0.360,MeasuredReceipt,finalize session whose blocks all passed aggregated t-of-n ECDSA attestation
+recordTombstone,AgentZKFHE_v11_Dynamic,68793,100,2,2.662,2.327,0.335,MeasuredReceipt,mark vacated cross-bucket unit as tombstone at epoch t_tomb without -DeltaW
+reclaimTombstone:H2,AgentZKFHE_v11_Dynamic,31807,100,2,1.868,1.553,0.315,MeasuredReceipt,verify min_l lastRefreshEpoch[b][l] > t_tomb and clear tombstone slot
+reportShareConflict:t3_noETH,AgentZKFHE_v11_Exception,94446,868,2,2.811,2.469,0.342,MeasuredReceipt,"pure-audit Route 1 poisoning evidence: verify accused sig + 3 honest sigs, suspend member"

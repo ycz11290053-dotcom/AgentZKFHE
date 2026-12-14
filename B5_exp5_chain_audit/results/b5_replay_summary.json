@@ -1,0 +1,9 @@
+{
+  "experiment": "B5_attack_replay_suite",
+  "tests_total": 17,
+  "tests_passed": 17,
+  "attack_and_boundary_reject_total": 15,
+  "attack_and_boundary_reject_passed": 15,
+  "rejection_rate_pct": 100,
+  "all_passed": true
+}
