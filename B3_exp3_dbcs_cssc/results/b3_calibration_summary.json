@@ -1,0 +1,23 @@
+{
+  "seal_profile": "Config_A_Main",
+  "d": 8192,
+  "C": 64,
+  "L": 128,
+  "M": 8,
+  "p": 114689,
+  "q_key_bits": 216,
+  "q_data_bits": 172,
+  "keygen_ms": 335.1481,
+  "single_ct_bytes": 524401,
+  "relin_key_MB": 2.5005,
+  "galois_key_MB": 60.0729,
+  "he_enc_ms": 4.1729,
+  "he_add_ms": 0.0648,
+  "he_cmult_ms": 0.5511,
+  "he_mult_relin_ms": 3.9296,
+  "he_rot_ms": 3.5253,
+  "dp_alpha_layer_ms": 4.2700,
+  "dp_beta_fold_5mem_ms": 1.0004,
+  "hot_min_blocks": 2,
+  "hot_min_refs": 16
+}

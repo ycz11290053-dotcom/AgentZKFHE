@@ -1,0 +1,41 @@
+================================================================================
+[B3 Stage 3B v1.1] Dynamic Evolution (E3-3) & 6-Variant Ablation (E3-4)
+  SEAL 4.1.2 BGV Config A | Genuine 30-step execution | U_max = 192
+================================================================================
+
+--------------------------------------------------------------------------------
+[Dataset] routing_L2_N64_T30 (routing_layer2_N64_T30.bin)
+--------------------------------------------------------------------------------
+  Running CSSC-Rebuild (T=30 genuine SEAL steps)... DONE | srv=35936.6 ms | rots=7680 | W_up(2P/Dec)=120.0/7677.7 MB | X_up=960.2 MB | nb=110b | err=0
+  [      DBCS-Full] +fold=  4440.5ms ( 8.09x) | W_up=12772.3MB X_up= 3742.8MB hubMax= 104.5MB | skip=15.5% hotL=35.7% cmul=  552 | db=    3 mig= 24 ref=107 | rvsa= 263660 | err=0
+  [    wo-Deadband] +fold=  4432.9ms ( 8.11x) | W_up=12772.3MB X_up= 3742.8MB hubMax= 104.5MB | skip=15.5% hotL=35.7% cmul=  552 | db=    0 mig= 24 ref=107 | rvsa= 263660 | err=0
+  [    wo-TombHyst] +fold=  7231.1ms ( 4.97x) | W_up=12485.7MB X_up= 2617.1MB hubMax=  66.5MB | skip= 0.0% hotL=93.7% cmul= 2923 | db=    3 mig=353 ref=108 | rvsa= 407815 | err=0
+  [    wo-CoSource] +fold=  4937.5ms ( 7.28x) | W_up=12668.2MB X_up= 5610.7MB hubMax= 124.0MB | skip=15.5% hotL=38.1% cmul=  898 | db=    3 mig= 24 ref=106 | rvsa= 293420 | err=0
+  [    wo-HotTrack] +fold=  3936.1ms ( 9.13x) | W_up=12772.3MB X_up= 3943.3MB hubMax= 111.5MB | skip=15.5% hotL= 0.0% cmul=    0 | db=    3 mig= 24 ref=107 | rvsa= 245356 | err=0
+  [wo-LayerRefresh] +fold=  4432.6ms ( 8.11x) | W_up=12755.2MB X_up= 3742.8MB hubMax= 104.5MB | skip=15.5% hotL=35.7% cmul=  552 | db=    3 mig= 24 ref=112 | rvsa= 263276 | err=0
+
+--------------------------------------------------------------------------------
+[Dataset] battle_L1_N64_T30 (battle_layer1_N64_T30.bin)
+--------------------------------------------------------------------------------
+  Running CSSC-Rebuild (T=30 genuine SEAL steps)... DONE | srv=90231.9 ms | rots=9024 | W_up(2P/Dec)=120.0/7465.6 MB | X_up=960.2 MB | nb=110b | err=0
+  [      DBCS-Full] +fold=  3527.9ms (25.58x) | W_up= 7632.1MB X_up= 2079.9MB hubMax=  71.0MB | skip= 4.2% hotL=27.9% cmul=  280 | db=   21 mig=  8 ref= 63 | rvsa= 191868 | err=0
+  [    wo-Deadband] +fold=  3529.1ms (25.57x) | W_up= 7632.1MB X_up= 2079.9MB hubMax=  71.0MB | skip= 4.2% hotL=27.9% cmul=  280 | db=    0 mig=  8 ref= 63 | rvsa= 191868 | err=0
+  [    wo-TombHyst] +fold=  5383.3ms (16.76x) | W_up= 6352.4MB X_up= 2865.6MB hubMax=  72.0MB | skip= 1.5% hotL=68.1% cmul= 1241 | db=   21 mig=195 ref= 48 | rvsa= 260794 | err=0
+  [    wo-CoSource] +fold=  4061.3ms (22.22x) | W_up= 7552.1MB X_up= 4302.4MB hubMax= 121.0MB | skip= 4.2% hotL=41.2% cmul=  618 | db=   21 mig=  8 ref= 64 | rvsa= 222716 | err=0
+  [    wo-HotTrack] +fold=  3276.3ms (27.54x) | W_up= 7632.1MB X_up= 2175.5MB hubMax=  72.5MB | skip= 4.2% hotL= 0.0% cmul=    0 | db=   21 mig=  8 ref= 63 | rvsa= 184188 | err=0
+  [wo-LayerRefresh] +fold=  3523.2ms (25.61x) | W_up= 7592.6MB X_up= 2079.9MB hubMax=  71.0MB | skip= 4.2% hotL=27.9% cmul=  280 | db=   21 mig=  8 ref= 99 | rvsa= 191292 | err=0
+
+--------------------------------------------------------------------------------
+[Dataset] as733_N1024_T30 (as733_mid30_N1024_T30.bin)
+--------------------------------------------------------------------------------
+  Running CSSC-Rebuild (T=30 genuine SEAL steps)... DONE | srv=528880.1 ms | rots=60736 | W_up(2P/Dec)=480.1/138981.9 MB | X_up=3840.8 MB | nb=86b | err=0
+  [      DBCS-Full] +fold= 30459.6ms (17.36x) | W_up=12732.2MB X_up=32370.0MB hubMax= 196.5MB | skip=14.2% hotL=69.3% cmul= 8986 | db=23391 mig= 83 ref= 54 | rvsa=1487184 | err=0
+  [    wo-Deadband] +fold= 33326.2ms (15.87x) | W_up=41654.5MB X_up=32370.0MB hubMax= 196.5MB | skip= 8.5% hotL=69.3% cmul= 8971 | db=    0 mig= 83 ref=327 | rvsa=1735248 | err=0
+  [    wo-TombHyst] +fold= 30961.9ms (17.08x) | W_up=13435.9MB X_up=32460.5MB hubMax= 197.0MB | skip=12.7% hotL=69.5% cmul= 9310 | db=23391 mig=315 ref= 61 | rvsa=1517264 | err=0
+  [    wo-CoSource] +fold= 35262.0ms (15.00x) | W_up=12596.2MB X_up=38405.3MB hubMax= 240.1MB | skip=16.4% hotL=75.3% cmul=13654 | db=23391 mig= 83 ref= 55 | rvsa=1789840 | err=0
+  [    wo-HotTrack] +fold= 22749.0ms (23.25x) | W_up=12732.2MB X_up=36581.9MB hubMax= 402.1MB | skip=14.2% hotL= 0.0% cmul=    0 | db=23391 mig= 83 ref= 54 | rvsa=1125584 | err=0
+  [wo-LayerRefresh] +fold= 30494.7ms (17.34x) | W_up=13054.3MB X_up=32375.0MB hubMax= 196.5MB | skip=14.2% hotL=69.3% cmul= 8987 | db=23391 mig= 83 ref= 84 | rvsa=1489680 | err=0
+
+================================================================================
+[STAGE 3B v1.1 COMPLETED] All 30-step genuine SEAL runs verified max_abs_err == 0!
+================================================================================

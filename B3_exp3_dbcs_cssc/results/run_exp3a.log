@@ -1,0 +1,33 @@
+================================================================================
+[B3 Stage 3A] Static Scaling (DBCS vs CSSC) & DP Adaptive Bucketing Benchmark
+  SEAL 4.1.2 BGV Config A: d=8192, C=64, p=114689, limbs={43,43,43,43,44}
+  Hot-track threshold    : min_blocks=2, min_refs=16
+================================================================================
+[Calib] KeyGen=335.148 ms | RelinKeys=2.500 MB | GaloisKeys=60.073 MB | CT=512.110 KB
+[Calib] Enc=4.173 ms | Add=0.065 ms | CMult=0.551 ms | Mult+Relin=3.930 ms | Rot=3.525 ms
+[Calib] DP weights: alpha_layer=4.270 ms, beta_fold(5-mem)=1.000 ms
+
+=== [E3-1] Static Scaling & CSSC Same-Platform Benchmark ===
+  [  as_caida_N64] N=  64 E=  580 | DBCS(lay=  16, srv=  119.6ms [asm=55.2, core=64.5], +fold=  136.2ms, nb=84b, err=0) | CSSC-P(ch= 1, rot=  576, srv=  3216.8ms, err=0) | Speedup(srv/+fold)=26.89x / 23.63x
+  [ as_caida_N128] N= 128 E= 1734 | DBCS(lay=  40, srv=  351.9ms [asm=192.1, core=159.8], +fold=  379.6ms, nb=83b, err=0) | CSSC-P(ch= 2, rot=  960, srv=  9423.4ms, err=0) | Speedup(srv/+fold)=26.78x / 24.82x
+  [ as_caida_N256] N= 256 E= 3508 | DBCS(lay=  72, srv=  836.3ms [asm=548.3, core=288.0], +fold=  875.5ms, nb=83b, err=0) | CSSC-P(ch= 3, rot= 1152, srv=  7710.0ms, err=0) | Speedup(srv/+fold)=9.22x / 8.81x
+  [ as_caida_N512] N= 512 E= 6286 | DBCS(lay= 135, srv= 1460.2ms [asm=920.6, core=539.6], +fold= 1510.7ms, nb=81b, err=0) | CSSC-P(ch= 4, rot= 1792, srv= 16806.7ms, err=0) | Speedup(srv/+fold)=11.51x / 11.13x
+  [as_caida_N1024] N=1024 E= 9294 | DBCS(lay= 209, srv= 2183.3ms [asm=1347.3, core=836.0], +fold= 2237.8ms, nb=82b, err=0) | CSSC-P(ch= 5, rot= 2432, srv= 25660.5ms, err=0) | Speedup(srv/+fold)=11.75x / 11.47x
+  [as_caida_N2048] N=2048 E=13922 | DBCS(lay= 330, srv= 3318.3ms [asm=1997.7, core=1320.5], +fold= 3380.8ms, nb=81b, err=0) | CSSC-P(ch= 7, rot= 3200, srv= 27962.3ms, err=0) | Speedup(srv/+fold)=8.43x / 8.27x
+  [as_caida_N4096] N=4096 E=24238 | DBCS(lay= 552, srv= 5587.1ms [asm=3391.6, core=2195.5], +fold= 5665.2ms, nb=81b, err=0) | CSSC-P(ch= 9, rot= 3328, srv= 38493.1ms, err=0) | Speedup(srv/+fold)=6.89x / 6.79x
+  [as_caida_N8192] N=8192 E=45642 | DBCS(lay=1093, srv=11520.9ms [asm=7198.3, core=4322.6], +fold=11648.6ms, nb=81b, err=0) | CSSC-P(ch=15, rot= 4928, srv= 53272.2ms, err=0) | Speedup(srv/+fold)=4.62x / 4.57x
+  [routing_L2_N64] N=  64 E=  839 | DBCS(lay=  16, srv=  109.3ms [asm=45.3, core=64.0], +fold=  109.9ms, nb=100b, err=0) | CSSC-P(ch= 1, rot=  256, srv=  1164.8ms, err=0) | Speedup(srv/+fold)=10.66x / 10.60x
+  [ battle_L1_N64] N=  64 E=  715 | DBCS(lay=  16, srv=  101.9ms [asm=38.0, core=63.9], +fold=  102.5ms, nb=100b, err=0) | CSSC-P(ch= 1, rot=  256, srv=  2061.1ms, err=0) | Speedup(srv/+fold)=20.23x / 20.11x
+
+=== [E3-2] Controlled-Skewness DP Bucketing Study (N=1024, Full SEAL) ===
+  [ skew_uniform_N1024] DP(lay=202, util=95.3%, +fold=3427.9ms, solve=0.020ms) | Fix4-optW(lay=211, +fold=3512.6ms) | Fix4-w1(lay= 218, +fold=3431.3ms) | Unb(lay= 224, +fold=3492.9ms)
+  [skew_moderate_N1024] DP(lay=241, util=79.5%, +fold=3886.6ms, solve=0.098ms) | Fix4-optW(lay=387, +fold=4566.1ms) | Fix4-w1(lay= 497, +fold=4941.3ms) | Unb(lay=1280, +fold=6117.2ms)
+  [   skew_heavy_N1024] DP(lay=244, util=77.8%, +fold=3897.9ms, solve=0.136ms) | Fix4-optW(lay=1012, +fold=6155.4ms) | Fix4-w1(lay=1523, +fold=8551.5ms) | Unb(lay=4096, +fold=18608.2ms)
+
+================================================================================
+[STAGE 3A COMPLETED] All full-SEAL runs verified max_abs_err == 0!
+  Outputs:
+    - results/b3_calibration_summary.json
+    - results/b3_static_scaling.csv
+    - results/b3_dp_bucketing_study.csv
+================================================================================
