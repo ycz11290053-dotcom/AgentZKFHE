@@ -1,0 +1,52 @@
+=== Running Mode: micro (Config A q0 full sweep + q1..q3 d_zk=512 validation) ===
+[MICRO] ConfigA_q0 op=acc_c2 d_zk=128 cons=256 vars=768 prove=22.84+/-0.08ms verify=0.549ms pass=5/5
+[MICRO] ConfigA_q0 op=acc_c3 d_zk=128 cons=384 vars=1152 prove=29.85+/-0.02ms verify=0.634ms pass=5/5
+[MICRO] ConfigA_q0 op=mul d_zk=128 cons=640 vars=1152 prove=41.49+/-0.36ms verify=0.647ms pass=5/5
+[MICRO] ConfigA_q0 op=asm_f4 d_zk=128 cons=512 vars=1664 prove=40.56+/-0.08ms verify=0.546ms pass=5/5
+[MICRO] ConfigA_q0 op=asm_f8 d_zk=128 cons=512 vars=2688 prove=58.51+/-0.41ms verify=0.510ms pass=5/5
+[MICRO] ConfigA_q0 op=asm_f16 d_zk=128 cons=512 vars=4736 prove=93.57+/-0.12ms verify=0.522ms pass=5/5
+[MICRO] ConfigA_q0 op=acc_c2 d_zk=256 cons=512 vars=1536 prove=45.67+/-0.02ms verify=0.636ms pass=5/5
+[MICRO] ConfigA_q0 op=acc_c3 d_zk=256 cons=768 vars=2304 prove=59.79+/-0.14ms verify=0.745ms pass=5/5
+[MICRO] ConfigA_q0 op=mul d_zk=256 cons=1280 vars=2304 prove=82.69+/-0.07ms verify=0.793ms pass=5/5
+[MICRO] ConfigA_q0 op=asm_f4 d_zk=256 cons=1024 vars=3328 prove=81.13+/-0.08ms verify=0.579ms pass=5/5
+[MICRO] ConfigA_q0 op=asm_f8 d_zk=256 cons=1024 vars=5376 prove=116.40+/-0.11ms verify=0.588ms pass=5/5
+[MICRO] ConfigA_q0 op=asm_f16 d_zk=256 cons=1024 vars=9472 prove=187.21+/-0.14ms verify=0.614ms pass=5/5
+[MICRO] ConfigA_q0 op=acc_c2 d_zk=512 cons=1024 vars=3072 prove=91.50+/-0.06ms verify=0.834ms pass=5/5
+[MICRO] ConfigA_q0 op=acc_c3 d_zk=512 cons=1536 vars=4608 prove=120.08+/-0.68ms verify=1.039ms pass=5/5
+[MICRO] ConfigA_q0 op=mul d_zk=512 cons=2560 vars=4608 prove=165.79+/-0.16ms verify=1.150ms pass=5/5
+[MICRO] ConfigA_q0 op=asm_f4 d_zk=512 cons=2048 vars=6656 prove=162.26+/-0.28ms verify=0.736ms pass=5/5
+[MICRO] ConfigA_q0 op=asm_f8 d_zk=512 cons=2048 vars=10752 prove=233.29+/-0.62ms verify=0.758ms pass=5/5
+[MICRO] ConfigA_q0 op=asm_f16 d_zk=512 cons=2048 vars=18944 prove=375.01+/-1.22ms verify=0.801ms pass=5/5
+[MICRO] ConfigA_q1 op=acc_c2 d_zk=512 cons=1024 vars=3072 prove=91.76+/-0.16ms verify=0.889ms pass=3/3
+[MICRO] ConfigA_q2 op=acc_c2 d_zk=512 cons=1024 vars=3072 prove=91.48+/-0.05ms verify=0.880ms pass=3/3
+[MICRO] ConfigA_q3 op=acc_c2 d_zk=512 cons=1024 vars=3072 prove=91.49+/-0.18ms verify=0.861ms pass=3/3
+[MICRO] ConfigA_q1 op=mul d_zk=512 cons=2560 vars=4608 prove=166.18+/-0.39ms verify=1.180ms pass=3/3
+[MICRO] ConfigA_q2 op=mul d_zk=512 cons=2560 vars=4608 prove=166.02+/-0.22ms verify=1.198ms pass=3/3
+[MICRO] ConfigA_q3 op=mul d_zk=512 cons=2560 vars=4608 prove=165.81+/-0.32ms verify=1.182ms pass=3/3
+[MICRO] ConfigA_q1 op=asm_f16 d_zk=512 cons=2048 vars=18944 prove=375.35+/-0.67ms verify=0.879ms pass=3/3
+[MICRO] ConfigA_q2 op=asm_f16 d_zk=512 cons=2048 vars=18944 prove=375.38+/-0.38ms verify=0.875ms pass=3/3
+[MICRO] ConfigA_q3 op=asm_f16 d_zk=512 cons=2048 vars=18944 prove=375.19+/-0.60ms verify=0.908ms pass=3/3
+[SAVED] ./results/b4_rvsa_microbench.csv (27 rows)
+=== Running Mode: parallel (d_zk=512, tasks=256) ===
+[PAR] op=acc_c2 w=1 prove_wall=23478.77ms verify_wall=205.39ms ips=10.90 speedup=1.00x pass=256/256
+[PAR] op=acc_c2 w=8 prove_wall=2942.60ms verify_wall=27.60ms ips=87.00 speedup=7.98x pass=256/256
+[PAR] op=acc_c2 w=16 prove_wall=1540.75ms verify_wall=18.07ms ips=166.15 speedup=15.24x pass=256/256
+[PAR] op=acc_c2 w=32 prove_wall=965.63ms verify_wall=10.45ms ips=265.11 speedup=24.31x pass=256/256
+[PAR] op=acc_c2 w=64 prove_wall=826.55ms verify_wall=12.78ms ips=309.72 speedup=28.41x pass=256/256
+[PAR] op=mul w=1 prove_wall=42542.97ms verify_wall=285.14ms ips=6.02 speedup=1.00x pass=256/256
+[PAR] op=mul w=8 prove_wall=5331.11ms verify_wall=40.46ms ips=48.02 speedup=7.98x pass=256/256
+[PAR] op=mul w=16 prove_wall=2793.96ms verify_wall=21.74ms ips=91.63 speedup=15.23x pass=256/256
+[PAR] op=mul w=32 prove_wall=1749.55ms verify_wall=14.86ms ips=146.32 speedup=24.32x pass=256/256
+[PAR] op=mul w=64 prove_wall=1475.79ms verify_wall=16.92ms ips=173.47 speedup=28.83x pass=256/256
+[PAR] op=asm_f16 w=1 prove_wall=96164.26ms verify_wall=180.65ms ips=2.66 speedup=1.00x pass=256/256
+[PAR] op=asm_f16 w=8 prove_wall=12094.42ms verify_wall=27.33ms ips=21.17 speedup=7.95x pass=256/256
+[PAR] op=asm_f16 w=16 prove_wall=6293.37ms verify_wall=16.77ms ips=40.68 speedup=15.28x pass=256/256
+[PAR] op=asm_f16 w=32 prove_wall=3948.93ms verify_wall=9.91ms ips=64.83 speedup=24.35x pass=256/256
+[PAR] op=asm_f16 w=64 prove_wall=3383.81ms verify_wall=11.66ms ips=75.65 speedup=28.42x pass=256/256
+[PAR] op=acc_c3 w=1 prove_wall=30738.59ms verify_wall=257.08ms ips=8.33 speedup=1.00x pass=256/256
+[PAR] op=acc_c3 w=64 prove_wall=1068.35ms verify_wall=15.76ms ips=239.62 speedup=28.77x pass=256/256
+[PAR] op=asm_f4 w=1 prove_wall=41634.15ms verify_wall=178.65ms ips=6.15 speedup=1.00x pass=256/256
+[PAR] op=asm_f4 w=64 prove_wall=1470.95ms verify_wall=12.31ms ips=174.04 speedup=28.30x pass=256/256
+[PAR] op=asm_f8 w=1 prove_wall=59806.80ms verify_wall=181.34ms ips=4.28 speedup=1.00x pass=256/256
+[PAR] op=asm_f8 w=64 prove_wall=2079.84ms verify_wall=11.41ms ips=123.09 speedup=28.76x pass=256/256
+[SAVED] ./results/b4_parallel_scaling.csv (21 rows)

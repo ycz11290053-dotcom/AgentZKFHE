@@ -1,0 +1,111 @@
+{
+  "checks": {
+    "b4_proof_zero_failure": {
+      "micro_failures": 0,
+      "parallel_failures": 0,
+      "workload_4limb_total_instances": 95616,
+      "workload_4limb_failures": 0,
+      "pass": true
+    },
+    "b4_vs_b3_static_exact_match": {
+      "checked_datasets": 10,
+      "mismatches": [],
+      "pass": true
+    },
+    "b4_vs_b3_dynamic_30step_exact_match": {
+      "datasets": {
+        "routing_L2_N64_T30": {
+          "T": 30,
+          "total_v11_instances": 263660,
+          "avg_v11_instances_per_step": 8788.67,
+          "total_v10_instances": 2199340,
+          "v10_to_v11_instance_reduction_x": 8.342
+        },
+        "battle_L1_N64_T30": {
+          "T": 30,
+          "total_v11_instances": 191868,
+          "avg_v11_instances_per_step": 6395.6,
+          "total_v10_instances": 1298940,
+          "v10_to_v11_instance_reduction_x": 6.77
+        },
+        "as733_N1024_T30": {
+          "T": 30,
+          "total_v11_instances": 1487184,
+          "avg_v11_instances_per_step": 49572.8,
+          "total_v10_instances": 7077840,
+          "v10_to_v11_instance_reduction_x": 4.759
+        }
+      },
+      "mismatches": [],
+      "pass": true
+    }
+  },
+  "all_passed": true,
+  "calibration_4limb_64w": {
+    "rho_prove_sustained": 1.1437,
+    "rho_verify_sustained": 0.8141,
+    "max_prove_calibration_rel_err_pct": 1.343,
+    "workloads": [
+      {
+        "workload": "routing_L2_N64_v11_f16",
+        "measured_prove_s": 85.678,
+        "burst_pred_prove_s": 74.987,
+        "ratio_prove": 1.1426,
+        "measured_verify_s": 0.287,
+        "burst_pred_verify_s": 0.343,
+        "ratio_verify": 0.8376
+      },
+      {
+        "workload": "battle_L1_N64_v11_f16",
+        "measured_prove_s": 81.583,
+        "burst_pred_prove_s": 70.757,
+        "ratio_prove": 1.153,
+        "measured_verify_s": 0.285,
+        "burst_pred_verify_s": 0.328,
+        "ratio_verify": 0.8675
+      },
+      {
+        "workload": "as_caida_N64_v11_f16",
+        "measured_prove_s": 74.326,
+        "burst_pred_prove_s": 65.062,
+        "ratio_prove": 1.1424,
+        "measured_verify_s": 0.265,
+        "burst_pred_verify_s": 0.301,
+        "ratio_verify": 0.8801
+      },
+      {
+        "workload": "as_caida_N64_v11_f8",
+        "measured_prove_s": 56.134,
+        "burst_pred_prove_s": 48.42,
+        "ratio_prove": 1.1593,
+        "measured_verify_s": 0.297,
+        "burst_pred_verify_s": 0.326,
+        "ratio_verify": 0.911
+      },
+      {
+        "workload": "as_caida_N64_v10_naive",
+        "measured_prove_s": 84.267,
+        "burst_pred_prove_s": 74.507,
+        "ratio_prove": 1.131,
+        "measured_verify_s": 0.806,
+        "burst_pred_verify_s": 1.128,
+        "ratio_verify": 0.7141
+      },
+      {
+        "workload": "as_caida_N256_v11_f16",
+        "measured_prove_s": 619.388,
+        "burst_pred_prove_s": 546.1,
+        "ratio_prove": 1.1342,
+        "measured_verify_s": 1.516,
+        "burst_pred_verify_s": 2.249,
+        "ratio_verify": 0.6742
+      }
+    ]
+  },
+  "scheme2_config_a_constants": {
+    "per_agent_mask_smudge_ms": 0.8769,
+    "client_combine_r2_ms": 0.6663,
+    "client_combine_r1_ms": 0.982,
+    "committee_physical_cores_assumed": 32
+  }
+}

@@ -1,0 +1,8 @@
+=== Running Mode: workload (full 4-limb real calibration, 6 specs) ===
+[WORKLOAD] routing_L2_N64_v11_f16 w=64 inst=6976 prove_wall=85.678s verify_wall=0.287s pass=6976/6976
+[WORKLOAD] battle_L1_N64_v11_f16 w=64 inst=6656 prove_wall=81.583s verify_wall=0.285s pass=6656/6656
+[WORKLOAD] as_caida_N64_v11_f16 w=64 inst=6080 prove_wall=74.326s verify_wall=0.265s pass=6080/6080
+[WORKLOAD] as_caida_N64_v11_f8 w=64 inst=6720 prove_wall=56.134s verify_wall=0.297s pass=6720/6720
+[WORKLOAD] as_caida_N64_v10_naive w=64 inst=22272 prove_wall=84.267s verify_wall=0.806s pass=22272/22272
+[WORKLOAD] as_caida_N256_v11_f16 w=64 inst=46912 prove_wall=619.387s verify_wall=1.516s pass=46912/46912
+[SAVED] ./results/b4_real_workload_calib.csv (6 rows)

@@ -1,0 +1,7 @@
+workload,asm_op,acc_op,d_zk,workers,n_asm_ops,n_mul_ops,n_acc_ops,n_bind_instances
+routing_L2_N64_v11_f16,asm_f16,acc_c2,512,64,78,16,15,1
+battle_L1_N64_v11_f16,asm_f16,acc_c2,512,64,73,16,15,1
+as_caida_N64_v11_f16,asm_f16,acc_c2,512,64,67,16,12,4
+as_caida_N64_v11_f8,asm_f8,acc_c2,512,64,77,16,12,4
+as_caida_N64_v10_naive,acc_c2,acc_c2,512,64,320,16,12,4
+as_caida_N256_v11_f16,asm_f16,acc_c2,512,64,599,72,62,10
